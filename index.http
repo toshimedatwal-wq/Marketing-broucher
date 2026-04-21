@@ -1,0 +1,2562 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>DianApps — 360° Marketing Intelligence Brochure 2026</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  /* ============================================================
+     DianApps 2026 Marketing Brochure — Print-Ready A4 Redesign
+     Brand palette (unchanged from source):
+        #FF6B1A orange   #0A1F5C navy   #1F2937 ink
+        #6B7280 muted    #CBD5E1 soft   #10B981 ok   #EF4444 no
+     Page format: A4 portrait, 210 × 297 mm
+     Bleed: 3mm  ·  Safe zone: 12mm from trim
+     ============================================================ */
+
+  :root{
+    --orange:#FF6B1A;
+    --orange-soft:#FFF1E7;
+    --orange-deep:#E35800;
+    --navy:#0A1F5C;
+    --navy-soft:#EEF1FA;
+    --navy-deep:#06123A;
+    --ink:#1F2937;
+    --muted:#6B7280;
+    --soft:#CBD5E1;
+    --line:#E5E7EB;
+    --bg:#FAFAF7;
+    --paper:#FFFFFF;
+    --ok:#10B981;
+    --no:#EF4444;
+
+    --serif: 'Instrument Serif', 'Times New Roman', serif;
+    --sans: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+    --mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html,body{background:var(--bg); font-family:var(--sans); color:var(--ink); -webkit-font-smoothing:antialiased;}
+  body{ padding:40px 0 80px; }
+
+  /* Page navigation rail */
+  .rail{
+    position:fixed; top:16px; left:50%; transform:translateX(-50%);
+    background:rgba(10,31,92,0.92); color:#fff; backdrop-filter:blur(10px);
+    display:flex; gap:4px; padding:6px; border-radius:999px;
+    z-index:200; font-size:11px; letter-spacing:0.04em;
+    box-shadow:0 10px 30px rgba(10,31,92,0.25);
+    max-width: calc(100vw - 32px); overflow-x:auto;
+  }
+  .rail button{
+    all:unset; cursor:pointer; padding:6px 12px; border-radius:999px;
+    font-family:var(--mono); font-size:10px; color:#cdd5ee;
+    white-space:nowrap;
+  }
+  .rail button.on{ background:var(--orange); color:#fff; }
+  .rail button:hover{ color:#fff; }
+
+  /* A4 page */
+  .page{
+    width: 210mm;
+    height: 297mm;
+    background: var(--paper);
+    margin: 24px auto;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 30px 60px -20px rgba(10,31,92,0.18), 0 4px 12px rgba(0,0,0,0.04);
+    color:var(--ink);
+    page-break-after: always;
+  }
+  /* Bleed / safe-zone guides (toggle) */
+  .page::before{
+    content:""; position:absolute; inset:3mm;
+    border:0; pointer-events:none;
+  }
+  .page::after{
+    content:""; position:absolute; inset:12mm;
+    border:0; pointer-events:none;
+  }
+  body.guides .page::before{ border:1px dashed rgba(239,68,68,0.4); }
+  body.guides .page::after{ border:1px dashed rgba(16,185,129,0.4); }
+
+  /* Page folio */
+  .folio{
+    position:absolute; bottom:10mm; left:14mm; right:14mm;
+    display:flex; justify-content:space-between; align-items:center;
+    font-family:var(--mono); font-size:8.5pt; color:var(--muted);
+    letter-spacing:0.06em;
+  }
+  .folio .mark{ display:flex; gap:8px; align-items:center;}
+  .folio .mark .dot{ width:6px; height:6px; background:var(--orange); border-radius:50%;}
+  .folio .num{ font-variant-numeric: tabular-nums;}
+
+  /* Section eyebrow */
+  .eyebrow{
+    font-family:var(--mono); font-size:9pt; letter-spacing:0.22em;
+    color:var(--orange); text-transform:uppercase;
+    display:inline-flex; align-items:center; gap:10px;
+  }
+  .eyebrow::before{
+    content:""; width:22px; height:1px; background:var(--orange);
+  }
+
+  /* Section H1 */
+  .h1{
+    font-size: 36pt; line-height:1.04; font-weight:700; color:var(--navy);
+    letter-spacing:-0.02em;
+    font-family:var(--sans);
+  }
+  .h1 em{ font-family:var(--serif); font-style:italic; font-weight:400; color:var(--orange); }
+  .h2{
+    font-size: 20pt; line-height:1.1; font-weight:700; color:var(--navy);
+    letter-spacing:-0.015em;
+  }
+  .h3{
+    font-size: 13pt; line-height:1.2; font-weight:700; color:var(--navy);
+    letter-spacing:-0.005em;
+  }
+  .lede{
+    font-size: 12pt; line-height:1.55; color:var(--ink);
+    max-width: 62ch;
+  }
+  .body{
+    font-size: 10pt; line-height:1.55; color:var(--ink);
+  }
+  .small{
+    font-size: 9pt; line-height:1.5; color:var(--muted);
+  }
+  .mono{
+    font-family:var(--mono); font-size:9pt; letter-spacing:0.04em; color:var(--muted);
+  }
+
+  /* Brand mark */
+  .mark-logo{
+    display:inline-flex; align-items:baseline; gap:0;
+    font-weight:800; letter-spacing:-0.02em;
+  }
+  .mark-logo .dian{ color:var(--orange); }
+  .mark-logo .apps{ color:var(--navy); }
+  .mark-logo .dot{ color:var(--orange); }
+
+  /* Utility */
+  .col{ display:flex; flex-direction:column;}
+  .row{ display:flex;}
+  .gap-s{ gap:6mm;}
+  .gap-m{ gap:10mm;}
+  .gap-l{ gap:14mm;}
+
+  /* ----------------- COVER ----------------- */
+  .cover{
+    background: var(--paper);
+    padding: 14mm;
+    display:flex; flex-direction:column;
+  }
+  .cover-top{
+    display:flex; justify-content:space-between; align-items:flex-start;
+  }
+  .cover-brand{ font-size:18pt; }
+  .cover-edition{
+    font-family:var(--mono); font-size:8.5pt; letter-spacing:0.18em; color:var(--muted);
+    text-align:right; text-transform:uppercase;
+  }
+  .cover-edition b{ color:var(--navy); font-weight:600; display:block; margin-top:2px; letter-spacing:0.22em;}
+
+  .cover-art{
+    flex:1; position:relative;
+    margin-top: 14mm;
+    background: var(--navy);
+    border-radius: 0;
+    overflow:hidden;
+    display:flex; flex-direction:column; justify-content:space-between;
+    padding: 18mm 16mm;
+    color:#fff;
+  }
+  /* orb / grid art */
+  .cover-art::before{
+    content:""; position:absolute; inset:0;
+    background:
+      radial-gradient(120mm 120mm at 78% 30%, rgba(255,107,26,0.9), rgba(255,107,26,0) 60%),
+      radial-gradient(80mm 80mm at 20% 88%, rgba(255,107,26,0.28), transparent 65%),
+      linear-gradient(180deg, #0A1F5C 0%, #06123A 100%);
+    opacity:1;
+  }
+  .cover-art::after{
+    content:""; position:absolute; inset:0;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.05) 1px, transparent 1px);
+    background-size: 10mm 10mm;
+    mask-image: linear-gradient(180deg, black 20%, transparent 100%);
+  }
+  .cover-art > *{ position:relative; z-index:2;}
+
+  .cover-eyebrow{
+    font-family:var(--mono); font-size:9pt; letter-spacing:0.24em;
+    color:var(--orange); text-transform:uppercase;
+    display:inline-flex; align-items:center; gap:12px;
+  }
+  .cover-eyebrow::before{ content:""; width:28px; height:1px; background:var(--orange);}
+  .cover-title{
+    font-size: 56pt; line-height:0.96; font-weight:600;
+    letter-spacing:-0.03em; color:#fff;
+    font-family:var(--sans);
+    margin-top: 10mm;
+  }
+  .cover-title em{
+    font-family:var(--serif); font-style:italic; font-weight:400;
+    color:var(--orange);
+    display:block;
+  }
+  .cover-sub{
+    font-size:12pt; color:#B9C2DE; line-height:1.5; max-width: 90mm;
+    margin-top: 8mm;
+  }
+
+  .cover-stats{
+    display:grid; grid-template-columns: repeat(5,1fr);
+    border-top:1px solid rgba(255,255,255,0.15);
+    padding-top: 8mm; margin-top: 10mm;
+  }
+  .cover-stats .st{ padding-right:4mm; border-right:1px solid rgba(255,255,255,0.12); }
+  .cover-stats .st:last-child{ border-right:none; }
+  .cover-stats .n{
+    font-family:var(--sans); font-weight:700; font-size:22pt;
+    color:var(--orange); letter-spacing:-0.02em; line-height:1;
+  }
+  .cover-stats .lbl{
+    font-family:var(--mono); font-size:7.5pt; letter-spacing:0.08em;
+    color:#B9C2DE; text-transform:uppercase;
+    margin-top:4mm; line-height:1.35;
+  }
+
+  .cover-foot{
+    display:flex; justify-content:space-between; align-items:flex-end;
+    margin-top: 10mm;
+    font-family:var(--mono); font-size:9pt; color:var(--muted); letter-spacing:0.1em;
+  }
+  .cover-foot .pill{
+    display:inline-flex; align-items:center; gap:8px; padding:6px 12px;
+    background:var(--orange-soft); color:var(--orange-deep);
+    border-radius:999px; font-size:8pt; letter-spacing:0.14em;
+    text-transform:uppercase; font-weight:600;
+  }
+
+  /* ----------------- Standard page layout ----------------- */
+  .sheet{
+    padding: 16mm 14mm 22mm;
+    display:flex; flex-direction:column;
+    height: 100%;
+  }
+  .sheet header{
+    display:flex; justify-content:space-between; align-items:flex-start;
+    margin-bottom: 8mm;
+  }
+  .sheet header .eyebrow{ font-size:8.5pt;}
+  .sheet header .brand{
+    font-family:var(--mono); font-size:8pt; color:var(--muted);
+    letter-spacing:0.1em;
+  }
+
+  /* Pullquote */
+  .pullquote{
+    font-family:var(--serif); font-style:italic; font-size:20pt;
+    line-height:1.25; color:var(--navy); letter-spacing:-0.01em;
+    padding: 8mm 0 6mm;
+    border-top:2px solid var(--navy); border-bottom:1px solid var(--line);
+    position:relative;
+  }
+  .pullquote::before{
+    content:"“"; position:absolute; left:-3mm; top:-4mm;
+    font-size:54pt; color:var(--orange); line-height:1;
+  }
+
+  /* Stat card — premium */
+  .stat{
+    position:relative;
+    display:flex; flex-direction:column; gap:3mm;
+    padding: 7mm 6mm 6mm; background:var(--paper);
+    border:1px solid var(--line);
+    overflow:hidden;
+    transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+  }
+  .stat::before{
+    content:""; position:absolute; top:0; left:0; right:0; height:3px;
+    background: linear-gradient(90deg, var(--orange), #FFA865);
+  }
+  .stat::after{
+    content:""; position:absolute; right:-18mm; top:-18mm;
+    width: 40mm; height: 40mm; border-radius:50%;
+    background: radial-gradient(circle, rgba(255,107,26,0.12), transparent 70%);
+    pointer-events:none;
+  }
+  .stat:hover{ transform: translateY(-2px); box-shadow: 0 14px 30px -14px rgba(10,31,92,0.22); border-color:#dfe4ef;}
+  .stat .n{
+    font-weight:700; font-size:28pt; color:var(--navy);
+    letter-spacing:-0.03em; line-height:1;
+    font-variant-numeric: tabular-nums;
+    background: linear-gradient(180deg, var(--navy) 0%, #1a3480 100%);
+    -webkit-background-clip:text; background-clip:text;
+    -webkit-text-fill-color: transparent;
+  }
+  .stat .n small{ color:var(--orange); font-size:22pt; -webkit-text-fill-color: var(--orange);}
+  .stat .lbl{
+    font-family:var(--mono); font-size:7.5pt; letter-spacing:0.1em;
+    color:var(--muted); text-transform:uppercase;
+    line-height:1.4;
+  }
+  .stat .spark{
+    position:absolute; bottom:4mm; right:4mm; opacity:0.55;
+  }
+
+  /* Problem cards — premium with depth */
+  .p-card{
+    padding: 7mm 6mm; border:1px solid var(--line); background:var(--paper);
+    display:flex; flex-direction:column; gap:4mm;
+    position:relative; overflow:hidden;
+    transition: transform .25s ease, box-shadow .25s ease;
+    box-shadow: 0 1px 0 rgba(10,31,92,0.02);
+  }
+  .p-card::before{
+    content:""; position:absolute; left:0; top:0; bottom:0; width:3px;
+    background: linear-gradient(180deg, var(--orange) 0%, #FFA865 60%, transparent 100%);
+  }
+  .p-card::after{
+    content:""; position:absolute; right:-14mm; bottom:-14mm;
+    width:32mm; height:32mm; border-radius:50%;
+    background: radial-gradient(circle, rgba(10,31,92,0.04), transparent 70%);
+    pointer-events:none;
+  }
+  .p-card:hover{ transform: translateY(-2px); box-shadow: 0 18px 40px -20px rgba(10,31,92,0.25);}
+  .p-card .num{
+    font-family:var(--mono); font-size:7.5pt; color:var(--orange);
+    letter-spacing:0.22em; font-weight:700;
+    display:inline-flex; align-items:center; gap:6px;
+  }
+  .p-card .num::before{
+    content:""; width:12px; height:1px; background:var(--orange);
+  }
+  .p-card h4{
+    font-size: 13pt; font-weight:700; color:var(--navy); letter-spacing:-0.015em;
+    line-height:1.2;
+  }
+  .p-card ul{ list-style:none; display:flex; flex-direction:column; gap:3mm;}
+  .p-card li{
+    position:relative; padding-left:7mm; font-size:9pt; line-height:1.5; color:var(--ink);
+  }
+  .p-card li::before{
+    content:""; position:absolute; left:0; top:7px; width:4mm; height:1.5px; background:var(--orange); opacity:0.55;
+  }
+  .p-card .pill-bad{
+    display:inline-flex; align-items:center; gap:5px; font-family:var(--mono); font-size:7pt;
+    background:#FEF2F2; color:var(--no); padding:4px 9px; letter-spacing:0.12em;
+    text-transform:uppercase; font-weight:700; border:1px solid #FECACA;
+    align-self:flex-start;
+  }
+  .p-card .pill-bad::before{
+    content:""; width:6px; height:6px; background:var(--no); border-radius:50%;
+  }
+
+  /* Service index — premium */
+  .idx{
+    display:grid; grid-template-columns: repeat(3,1fr);
+    gap: 4mm;
+  }
+  .idx .svc{
+    border:1px solid var(--line); background:var(--paper);
+    padding:6mm; display:flex; flex-direction:column; gap:3mm;
+    position:relative; min-height: 28mm; overflow:hidden;
+    transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+  }
+  .idx .svc::before{
+    content:""; position:absolute; left:0; top:0; bottom:0; width:2px;
+    background:var(--orange); transform:scaleY(0); transform-origin:top;
+    transition: transform .3s ease;
+  }
+  .idx .svc:hover{ transform:translateY(-2px); box-shadow:0 14px 28px -14px rgba(10,31,92,0.2); border-color:#dfe4ef;}
+  .idx .svc:hover::before{ transform:scaleY(1);}
+  .idx .svc .no{
+    font-family:var(--mono); font-size:8pt; color:var(--orange);
+    letter-spacing:0.2em; font-weight:700;
+  }
+  .idx .svc .nm{
+    font-size: 10pt; font-weight:600; color:var(--navy); letter-spacing:-0.005em;
+    line-height:1.3;
+  }
+  .idx .svc .arr{
+    position:absolute; right:5mm; bottom:5mm;
+    font-family:var(--mono); font-size:10pt; color:var(--soft);
+    transition: color .25s ease, transform .25s ease;
+  }
+  .idx .svc:hover .arr{ color:var(--orange); transform: translateX(2px);}
+
+  /* Bar chart (ROAS) — premium */
+  .bar-row{
+    display:grid; grid-template-columns: 46mm 1fr 28mm;
+    align-items:center; gap:4mm; padding:4mm 0;
+    border-bottom:1px solid var(--line);
+    transition: background .2s ease;
+  }
+  .bar-row:hover{ background: linear-gradient(90deg, rgba(255,107,26,0.04), transparent 80%);}
+  .bar-row:last-child{ border-bottom:none;}
+  .bar-label{ font-size:9.5pt; font-weight:600; color:var(--navy); letter-spacing:-0.005em;}
+  .bar-track{
+    position:relative; height:10mm;
+    display:flex; flex-direction:column; justify-content:center; gap:1.8mm;
+  }
+  .bar-a, .bar-b{
+    height:3mm; border-radius:0; position:relative; overflow:hidden;
+  }
+  .bar-a{
+    background: linear-gradient(90deg, var(--orange) 0%, #FF8F4D 100%);
+    box-shadow: inset 0 -1px 0 rgba(227,88,0,0.4);
+  }
+  .bar-a::after{
+    content:""; position:absolute; right:0; top:0; width:2px; height:100%;
+    background:var(--orange-deep);
+  }
+  .bar-b{
+    background: repeating-linear-gradient(45deg, #CBD5E1 0 2px, #DDE3EC 2px 5px);
+  }
+  .bar-val{
+    text-align:right; font-family:var(--mono); font-size:9pt; color:var(--navy);
+    font-weight:700; letter-spacing:-0.005em;
+    font-variant-numeric: tabular-nums;
+  }
+  .bar-val span{ color:var(--muted); font-weight:500;}
+  .bar-legend{
+    display:flex; gap:8mm; font-family:var(--mono); font-size:8pt;
+    color:var(--muted); letter-spacing:0.1em; padding:3mm 0 5mm;
+    text-transform:uppercase; font-weight:600;
+  }
+  .bar-legend .dot{ width:12px; height:4px; display:inline-block; margin-right:5px; vertical-align:middle;}
+
+  /* Service deep page */
+  .svc-head{
+    background: var(--navy); color:#fff;
+    padding: 12mm 14mm 10mm; margin: -16mm -14mm 8mm -14mm;
+    position:relative; overflow:hidden;
+  }
+  .svc-head::after{
+    content:""; position:absolute; right:-30mm; top:-30mm;
+    width:90mm; height:90mm; border-radius:50%;
+    background: radial-gradient(circle, rgba(255,107,26,0.35), transparent 65%);
+    pointer-events:none;
+  }
+  .svc-head .n{
+    font-family:var(--mono); font-size:9pt; letter-spacing:0.2em; color:var(--orange);
+    text-transform:uppercase;
+  }
+  .svc-head h2{
+    font-size:26pt; font-weight:700; letter-spacing:-0.02em;
+    margin-top:4mm; line-height:1.05;
+  }
+  .svc-head .sub{
+    margin-top:4mm; font-family:var(--serif); font-style:italic;
+    font-size:13pt; color:#FFD2B4; line-height:1.4; max-width:160mm;
+  }
+
+  .two{
+    display:grid; grid-template-columns: 1fr 1fr; gap: 8mm;
+  }
+  .three{
+    display:grid; grid-template-columns: 1fr 1fr 1fr; gap: 6mm;
+  }
+  .four{
+    display:grid; grid-template-columns: repeat(4,1fr); gap: 4mm;
+  }
+
+  /* list with orange bullets */
+  .blist{ list-style:none; display:flex; flex-direction:column; gap:3.5mm;}
+  .blist li{
+    position:relative; padding-left:8mm; font-size:9.5pt; line-height:1.5;
+    color:var(--ink);
+  }
+  .blist li::before{
+    content:""; position:absolute; left:0; top:7px;
+    width:5mm; height:1px; background:var(--orange);
+  }
+
+  /* Sub-section heading within service */
+  .subh{
+    font-family:var(--sans); font-size:11pt; font-weight:700;
+    color:var(--navy); margin-bottom:4mm;
+    display:flex; align-items:center; gap:4mm;
+  }
+  .subh .tag{
+    font-family:var(--mono); font-size:8pt; color:var(--orange);
+    letter-spacing:0.1em; font-weight:600;
+    background:var(--orange-soft); padding:2px 8px;
+  }
+
+  .toolbar{
+    display:flex; flex-wrap:wrap; gap:3mm; padding:4mm 0;
+    border-top: 1px solid var(--line);
+    margin-top:4mm;
+  }
+  .toolbar span{
+    font-family:var(--mono); font-size:8pt; color:var(--muted);
+    background:var(--bg); padding:3px 8px; border:1px solid var(--line);
+    letter-spacing:0.05em;
+  }
+
+  .guarantee{
+    background: linear-gradient(180deg, var(--orange-soft), #fff);
+    border:1px solid var(--orange); border-left:3px solid var(--orange);
+    padding:6mm; display:flex; gap:6mm; align-items:flex-start;
+  }
+  .guarantee .tag{
+    font-family:var(--mono); font-size:8pt; color:var(--orange-deep);
+    letter-spacing:0.16em; font-weight:700; text-transform:uppercase;
+    white-space:nowrap;
+  }
+  .guarantee p{ font-size:9.5pt; line-height:1.5; color:var(--ink);}
+
+  /* chart-wrap premium */
+  .chart-wrap{
+    background: linear-gradient(180deg, var(--paper) 0%, #FAFBFD 100%);
+    border:1px solid var(--line); padding:8mm 7mm 6mm;
+    position:relative; overflow:hidden;
+  }
+  .chart-wrap::before{
+    content:""; position:absolute; top:0; left:0; right:0; height:3px;
+    background: linear-gradient(90deg, var(--orange) 0%, var(--navy) 100%);
+  }
+  .chart-head{
+    display:flex; justify-content:space-between; align-items:flex-start;
+    margin-bottom:4mm; padding-bottom:4mm; border-bottom:1px solid var(--line);
+  }
+  .chart-head .t{ font-size:10pt; font-weight:700; color:var(--navy); letter-spacing:-0.01em;}
+  .chart-head .s{ font-family:var(--mono); font-size:7.5pt; color:var(--muted); letter-spacing:0.1em; text-transform:uppercase; margin-top:2mm;}
+  .chart-kpis{ display:flex; gap:6mm;}
+  .chart-kpis .k{ text-align:right;}
+  .chart-kpis .k .v{ font-family:var(--sans); font-weight:700; font-size:14pt; color:var(--orange); letter-spacing:-0.02em; line-height:1;}
+  .chart-kpis .k .l{ font-family:var(--mono); font-size:7pt; color:var(--muted); letter-spacing:0.1em; text-transform:uppercase; margin-top:2mm;}
+
+  /* Matrix table — premium */
+  table.matrix{
+    width:100%; border-collapse:separate; border-spacing:0; font-size:9pt;
+    background:var(--paper); border:1px solid var(--line);
+  }
+  table.matrix th, table.matrix td{
+    text-align:left; padding:4mm 3.5mm; border-bottom:1px solid var(--line);
+    vertical-align:middle;
+  }
+  table.matrix thead th{
+    font-family:var(--mono); font-size:7.5pt; letter-spacing:0.14em;
+    color:var(--muted); text-transform:uppercase; font-weight:700;
+    background: linear-gradient(180deg, #F8F9FC, var(--paper));
+    border-bottom:2px solid var(--navy);
+  }
+  table.matrix thead th.dianapps-h{
+    background: linear-gradient(180deg, var(--navy), #0D2773); color:#fff;
+    border-bottom:2px solid var(--orange);
+  }
+  table.matrix tbody tr{ transition: background .2s ease;}
+  table.matrix tbody tr:nth-child(even){ background: rgba(10,31,92,0.015);}
+  table.matrix tbody tr:hover{ background: rgba(255,107,26,0.04);}
+  table.matrix td.cap{ font-weight:600; color:var(--navy); letter-spacing:-0.005em;}
+  table.matrix td.c{ text-align:center; font-family:var(--mono); font-size:8.5pt;}
+  .chk{ color:var(--ok); font-weight:800; font-size:12pt; display:inline-flex; width:6mm; height:6mm; border-radius:50%; align-items:center; justify-content:center; background:rgba(16,185,129,0.12);}
+  .xno{ color:var(--no); font-weight:800; font-size:11pt; display:inline-flex; width:6mm; height:6mm; border-radius:50%; align-items:center; justify-content:center; background:rgba(239,68,68,0.1);}
+  td.dianapps{ background: linear-gradient(90deg, var(--orange-soft), #FFF8F1); position:relative;}
+  td.dianapps::before{ content:""; position:absolute; left:0; top:0; bottom:0; width:2px; background:var(--orange);}
+
+  /* Stack groups */
+  .stack-grid{
+    display:grid; grid-template-columns: 1fr 1fr; gap:6mm;
+  }
+  .stack-grid{
+    display:grid; grid-template-columns:repeat(3, 1fr); gap:6mm;
+  }
+  .stack-card{
+    position:relative;
+    padding:8mm 7mm 7mm;
+    background:
+      radial-gradient(120% 60% at 100% 0%, rgba(255,107,26,0.08) 0%, transparent 55%),
+      linear-gradient(180deg, #FFFFFF 0%, #FAFAF7 100%);
+    border:1px solid var(--line);
+    border-radius:4mm;
+    overflow:hidden;
+    transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+    box-shadow: 0 1px 0 rgba(10,31,92,0.04);
+  }
+  .stack-card::before{
+    content:"";
+    position:absolute; inset:0 auto auto 0;
+    width:100%; height:3px;
+    background: linear-gradient(90deg, var(--orange) 0%, var(--orange-deep) 40%, var(--navy) 100%);
+    opacity:.9;
+  }
+  .stack-card::after{
+    content:"";
+    position:absolute; inset: auto -30mm -30mm auto;
+    width:60mm; height:60mm;
+    background: radial-gradient(circle at center, rgba(10,31,92,0.05) 0%, transparent 60%);
+    pointer-events:none;
+  }
+  .stack-card:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px -18px rgba(10,31,92,0.35), 0 2px 6px -3px rgba(10,31,92,0.15);
+    border-color: #D9DFF0;
+  }
+  .stack-card .ic{
+    position:relative;
+    width:14mm; height:14mm;
+    display:flex; align-items:center; justify-content:center;
+    border-radius:3.5mm;
+    background: linear-gradient(140deg, var(--navy) 0%, #13297A 55%, #0A1F5C 100%);
+    color:#FFEEDD;
+    box-shadow:
+      0 8px 18px -10px rgba(10,31,92,0.55),
+      inset 0 1px 0 rgba(255,255,255,0.14);
+    margin-bottom:5mm;
+  }
+  .stack-card .ic::after{
+    content:"";
+    position:absolute; inset:-1.5mm;
+    border-radius:5mm;
+    border:1px dashed rgba(255,107,26,0.35);
+    pointer-events:none;
+  }
+  .stack-card .ic svg{ width:7mm; height:7mm; stroke-width:1.8; color:var(--orange); }
+  .stack-card .n-chip{
+    position:absolute; top:7mm; right:7mm;
+    font-family:var(--mono); font-size:7.5pt; font-weight:700;
+    letter-spacing:0.12em; color:var(--orange);
+    padding:1.5mm 2.5mm;
+    background: var(--orange-soft);
+    border:1px solid #FAD9BE;
+    border-radius:2mm;
+  }
+  .stack-card h4{
+    font-family: 'Instrument Serif', serif;
+    font-size:16pt; font-weight:400; color:var(--navy); letter-spacing:-0.01em;
+    margin-bottom:3mm;
+    line-height:1.15;
+  }
+  .stack-card h4 em{ color:var(--orange); font-style:italic; }
+  .stack-card .rule{
+    width:10mm; height:2px;
+    background: linear-gradient(90deg, var(--orange) 0%, transparent 100%);
+    margin-bottom:3.5mm;
+  }
+  .stack-card .tools{
+    font-family:var(--mono); font-size:7.8pt; color:var(--muted);
+    line-height:1.75;
+    position:relative; z-index:1;
+  }
+  .stack-card .count{
+    position:absolute; bottom:4mm; right:6mm;
+    font-family:var(--mono); font-size:7pt; letter-spacing:0.1em;
+    color:#A8ADB8; text-transform:uppercase;
+  }
+
+  /* Omni-channel stages — premium */
+  .stages{
+    display:grid; grid-template-columns: 30mm 1fr 60mm 40mm;
+    gap:0;
+    border:1px solid var(--line); background:var(--paper);
+    overflow:hidden;
+  }
+  .stages .hh{
+    font-family:var(--mono); font-size:7.5pt; letter-spacing:0.14em;
+    text-transform:uppercase; color:#fff; font-weight:700;
+    padding:4mm 4mm; background:var(--navy);
+  }
+  .stages .cell{
+    padding:5mm 4mm; border-bottom:1px solid var(--line);
+    font-size:9pt; line-height:1.45; color:var(--ink);
+  }
+  .stages .row-group:nth-child(even) .cell{ background:#FAFBFD;}
+  .stages .stg{
+    font-weight:800; color:var(--navy); font-size:10pt;
+    position:relative; padding-left:6mm;
+    letter-spacing:-0.01em;
+  }
+  .stages .stg::before{
+    content:""; position:absolute; left:0; top:50%; transform:translateY(-50%);
+    width:3px; height:60%; background:var(--orange);
+  }
+
+  /* CTA closing page */
+  .cta-page{
+    background: var(--navy); color:#fff;
+    padding: 14mm; display:flex; flex-direction:column; position:relative;
+    overflow:hidden;
+  }
+  .cta-page::before{
+    content:""; position:absolute; inset:0;
+    background:
+      radial-gradient(140mm 140mm at 88% 18%, rgba(255,107,26,0.6), transparent 60%),
+      radial-gradient(90mm 90mm at 10% 90%, rgba(255,107,26,0.18), transparent 65%);
+  }
+  .cta-page > *{ position:relative; z-index:1;}
+  .cta-page .eyebrow{ color:var(--orange);}
+  .cta-page .eyebrow::before{ background:var(--orange);}
+  .cta-title{
+    font-size:44pt; line-height:1; font-weight:700; letter-spacing:-0.03em;
+    color:#fff; margin-top:6mm;
+  }
+  .cta-title em{
+    font-family:var(--serif); font-style:italic; font-weight:400;
+    color:var(--orange); display:block;
+  }
+  .cta-body{
+    font-size:12pt; line-height:1.55; color:#C6CFE5;
+    max-width: 150mm; margin-top:8mm;
+  }
+  .cta-list{
+    list-style:none; display:flex; flex-direction:column; gap:3mm;
+    margin-top:10mm;
+  }
+  .cta-list li{
+    display:flex; align-items:center; gap:6mm;
+    padding: 5mm 6mm;
+    background:rgba(255,255,255,0.06);
+    border:1px solid rgba(255,255,255,0.14);
+    border-left:2px solid var(--orange);
+    font-size:11pt; font-weight:600; color:#fff;
+  }
+  .cta-list li .arrow{
+    color:var(--orange); font-family:var(--mono); font-size:11pt;
+  }
+
+  .cta-contact{
+    margin-top:auto; padding-top:10mm;
+    border-top:1px solid rgba(255,255,255,0.14);
+    display:grid; grid-template-columns: 1fr 1fr; gap:6mm;
+  }
+  .cta-contact .url{
+    font-family:var(--mono); font-size:14pt; color:var(--orange);
+    letter-spacing:0.02em; font-weight:500;
+  }
+  .cta-contact .line{
+    font-family:var(--mono); font-size:8.5pt; color:#C6CFE5;
+    letter-spacing:0.08em; line-height:1.7;
+  }
+  .cta-contact .line b{ color:#fff; font-weight:600; display:block; margin-bottom:2mm; letter-spacing:0.14em;}
+
+  /* Page corner marker — crop marks feel */
+  .crop{
+    position:absolute; width:4mm; height:4mm; border-color:var(--navy);
+  }
+  .crop.tl{ top:4mm; left:4mm; border-top:0.5px solid; border-left:0.5px solid;}
+  .crop.tr{ top:4mm; right:4mm; border-top:0.5px solid; border-right:0.5px solid;}
+  .crop.bl{ bottom:4mm; left:4mm; border-bottom:0.5px solid; border-left:0.5px solid;}
+  .crop.br{ bottom:4mm; right:4mm; border-bottom:0.5px solid; border-right:0.5px solid;}
+
+  /* Minimal responsive: scale pages down when viewport narrow */
+  @media (max-width: 900px){
+    body{ padding:12px 0; }
+    .page{ transform: scale(0.5); transform-origin: top center; margin: -74mm auto 0; }
+  }
+
+  /* Print */
+  @media print{
+    body{ padding:0; background:#fff;}
+    .rail{ display:none;}
+    .page{ box-shadow:none; margin:0; page-break-after:always;}
+    @page{ size: A4; margin:0;}
+  }
+</style>
+</head>
+<body>
+
+<nav class="rail" id="rail"></nav>
+
+<!-- ============================================================
+                          PAGE 1 — COVER
+============================================================ -->
+<section class="page cover" data-screen-label="01 Cover">
+  <span class="crop tl"></span><span class="crop tr"></span><span class="crop bl"></span><span class="crop br"></span>
+
+  <div class="cover-top">
+    <div class="mark-logo cover-brand">
+      <span class="dian">Dian</span><span class="apps">Apps</span><span class="dot">.</span>
+    </div>
+    <div class="cover-edition">
+      Marketing Brochure
+      <b data-tw="cover-edition">2026 Edition</b>
+    </div>
+  </div>
+
+  <div class="cover-art">
+    <div>
+      <span class="cover-eyebrow" data-tw="cover-tagline">360° Full-Spectrum Marketing Intelligence</span>
+      <h1 class="cover-title">
+        The Complete<br>
+        <em>Marketing System</em>
+        Your Brand Deserves.
+      </h1>
+      <p class="cover-sub">
+        Every channel. Every touchpoint. Every conversion — measured, optimized, and scaled.
+        From AI-powered paid media and Answer Engine Optimization to omni-channel CRM,
+        influencer performance, multilingual SEO, video marketing, PR, and beyond —
+        DianApps operates as your complete growth engine, not just another agency.
+      </p>
+    </div>
+
+    <div class="cover-stats">
+      <div class="st"><div class="n">18</div><div class="lbl">Integrated Marketing Disciplines</div></div>
+      <div class="st"><div class="n">$2B<small>+</small></div><div class="lbl">Client Revenue Influenced</div></div>
+      <div class="st"><div class="n">3.8×</div><div class="lbl">Average ROAS Delivered</div></div>
+      <div class="st"><div class="n">54%</div><div class="lbl">Average CAC Reduction</div></div>
+      <div class="st"><div class="n">98%</div><div class="lbl">Client Retention Rate</div></div>
+    </div>
+  </div>
+
+  <div class="cover-foot">
+    <span>2026 Edition &nbsp;|&nbsp; dianapps.com &nbsp;|&nbsp; hello@dianapps.com</span>
+    <span class="pill">Volume 01 · 360° Intelligence</span>
+  </div>
+</section>
+
+<!-- ============================================================
+                  PAGE 2 — EXECUTIVE SUMMARY
+============================================================ -->
+<section class="page" data-screen-label="02 Executive Summary">
+  <div class="sheet">
+    <header>
+      <span class="eyebrow">Executive Summary</span>
+      <span class="mono mark-logo"><span class="dian">Dian</span><span class="apps">Apps</span></span>
+    </header>
+
+    <h1 class="h1">
+      Why DianApps Is the <em>Only</em><br>Marketing Partner You Need.
+    </h1>
+
+    <div class="two" style="margin-top:10mm;">
+      <p class="lede">
+        The modern marketing landscape demands more than isolated campaigns. It demands a system —
+        one where every channel informs every other, where data flows freely from ad impression to
+        revenue event, and where decisions are made on evidence, not intuition.
+      </p>
+      <p class="lede">
+        DianApps delivers that system — 18 integrated marketing disciplines operating as a single
+        growth engine, purpose-built for enterprises and high-growth businesses that refuse to
+        leave performance on the table.
+      </p>
+    </div>
+
+    <div class="pullquote" style="margin-top:14mm;">
+      DianApps delivers the complete growth stack — 18 integrated disciplines that operate as one
+      system. Zero silos. Zero attribution gaps. Every dollar of spend connected to a revenue outcome.
+    </div>
+
+    <div class="four" style="margin-top:10mm;">
+      <div class="stat"><div class="n">18</div><div class="lbl">Integrated Marketing Disciplines</div></div>
+      <div class="stat"><div class="n">$2B<small>+</small></div><div class="lbl">Client Revenue Influenced</div></div>
+      <div class="stat"><div class="n">3.8×</div><div class="lbl">Average ROAS Delivered</div></div>
+      <div class="stat"><div class="n">98%</div><div class="lbl">Client Retention Rate</div></div>
+    </div>
+
+    <div style="margin-top:auto;"></div>
+
+    <div class="folio">
+      <span class="mark"><span class="dot"></span> DIANAPPS · 2026</span>
+      <span>Executive Summary</span>
+      <span class="num">02</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+                  PAGE 3 — PROBLEM WE SOLVE
+============================================================ -->
+<section class="page" data-screen-label="03 The Problem">
+  <div class="sheet">
+    <header>
+      <span class="eyebrow">The Problem We Solve</span>
+      <span class="mono">03 / Goals &amp; Challenges</span>
+    </header>
+
+    <h2 class="h1" style="font-size:30pt;">
+      Key Goals &amp; Challenges<br>in <em>Modern Digital Marketing</em>
+    </h2>
+
+    <p class="lede" style="margin-top:8mm; max-width:160mm;">
+      Most brands face three compounding barriers when trying to scale digitally.
+      DianApps solves all three — simultaneously.
+    </p>
+
+    <div class="three" style="margin-top:10mm;">
+
+      <div class="p-card">
+        <span class="num">01 · ACQUIRE</span>
+        <h4>Acquire &amp; Grow Users</h4>
+        <span class="pill-bad">Without DianApps</span>
+        <ul>
+          <li>No multi-touch attribution — last-click steals credit</li>
+          <li>Manual campaigns, limited audience precision</li>
+          <li>Zero mobile fraud protection on UA spend</li>
+          <li>No AEO/GEO coverage — 40%+ of queries missed</li>
+        </ul>
+      </div>
+
+      <div class="p-card">
+        <span class="num">02 · ENGAGE</span>
+        <h4>Engage &amp; Retain Customers</h4>
+        <span class="pill-bad">Without DianApps</span>
+        <ul>
+          <li>Poor UX and broken deep links killing conversion</li>
+          <li>Basic, manual audience targeting — no segmentation</li>
+          <li>No lifecycle automation to maximize LTV</li>
+          <li>Siloed channels — no omni-channel narrative</li>
+        </ul>
+      </div>
+
+      <div class="p-card">
+        <span class="num">03 · OPERATE</span>
+        <h4>Streamline Operations</h4>
+        <span class="pill-bad">Without DianApps</span>
+        <ul>
+          <li>Fragmented stack — no unified data layer</li>
+          <li>SDK &amp; API integration costs per partner</li>
+          <li>Manual data processing and siloed analytics</li>
+          <li>Dev and marketing teams disconnected</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="folio">
+      <span class="mark"><span class="dot"></span> DIANAPPS · 2026</span>
+      <span>The Problem We Solve</span>
+      <span class="num">03</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+             PAGE 4 — PROVEN PERFORMANCE (NEW)
+============================================================ -->
+<section class="page" data-screen-label="04 Proven Performance">
+  <div class="sheet">
+    <header>
+      <span class="eyebrow">Proven Performance</span>
+      <span class="mono">04 / The Results Curve</span>
+    </header>
+
+    <h2 class="h1" style="font-size:30pt;">
+      Typical Client <em>Performance Trajectory</em><br>— 12-Month Engagement.
+    </h2>
+    <p class="lede" style="margin-top:6mm; max-width:160mm;">
+      Our clients consistently achieve <b>54% CAC reduction</b> and <b>3.8× blended ROAS</b> within
+      12 months of a full-system engagement. Here is what that curve looks like — and the milestones
+      that shape it.
+    </p>
+
+    <div style="margin-top:8mm;">
+
+      <div class="chart-wrap">
+        <div class="chart-head">
+          <div>
+            <div class="t">Performance Trajectory · 12-Month View</div>
+            <div class="s">Blended across 180+ client engagements · 2023–2025</div>
+          </div>
+          <div class="chart-kpis">
+            <div class="k"><div class="v">3.8×</div><div class="l">Peak ROAS</div></div>
+            <div class="k"><div class="v" style="color:var(--navy);">−54%</div><div class="l">CAC Drop</div></div>
+          </div>
+        </div>
+        <svg viewBox="0 0 700 230" width="100%" style="display:block;">
+          <defs>
+            <linearGradient id="roasFill" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#FF6B1A" stop-opacity="0.28"/>
+              <stop offset="60%" stop-color="#FF6B1A" stop-opacity="0.08"/>
+              <stop offset="100%" stop-color="#FF6B1A" stop-opacity="0"/>
+            </linearGradient>
+            <linearGradient id="roasLine" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#FFA865"/>
+              <stop offset="100%" stop-color="#E35800"/>
+            </linearGradient>
+            <filter id="roasGlow" x="-20%" y="-20%" width="140%" height="140%">
+              <feGaussianBlur stdDeviation="3" result="b"/>
+              <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+            </filter>
+          </defs>
+
+          <!-- grid (horizontal) -->
+          <g stroke="#EEF1F6" stroke-width="1">
+            <line x1="50" y1="30" x2="680" y2="30"/>
+            <line x1="50" y1="70" x2="680" y2="70"/>
+            <line x1="50" y1="110" x2="680" y2="110"/>
+            <line x1="50" y1="150" x2="680" y2="150"/>
+            <line x1="50" y1="190" x2="680" y2="190"/>
+          </g>
+          <!-- y axis baseline -->
+          <line x1="50" y1="30" x2="50" y2="190" stroke="#CBD5E1" stroke-width="1"/>
+          <!-- vertical tick lines at months -->
+          <g stroke="#F3F5F9" stroke-width="1" stroke-dasharray="2 3">
+            <line x1="155" y1="30" x2="155" y2="190"/>
+            <line x1="260" y1="30" x2="260" y2="190"/>
+            <line x1="365" y1="30" x2="365" y2="190"/>
+            <line x1="470" y1="30" x2="470" y2="190"/>
+            <line x1="575" y1="30" x2="575" y2="190"/>
+          </g>
+
+          <!-- y axis labels -->
+          <g font-family="JetBrains Mono" font-size="8.5" fill="#94A3B8" font-weight="500">
+            <text x="10" y="34">4.0×</text>
+            <text x="10" y="74">3.0×</text>
+            <text x="10" y="114">2.0×</text>
+            <text x="10" y="154">1.0×</text>
+            <text x="10" y="194">0.0×</text>
+          </g>
+          <!-- x axis labels -->
+          <g font-family="JetBrains Mono" font-size="8.5" fill="#6B7280" font-weight="600" letter-spacing="1">
+            <text x="50" y="212" text-anchor="middle">M0</text>
+            <text x="155" y="212" text-anchor="middle">M2</text>
+            <text x="260" y="212" text-anchor="middle">M4</text>
+            <text x="365" y="212" text-anchor="middle">M6</text>
+            <text x="470" y="212" text-anchor="middle">M8</text>
+            <text x="575" y="212" text-anchor="middle">M10</text>
+            <text x="680" y="212" text-anchor="middle">M12</text>
+          </g>
+
+          <!-- phase band (Scale) -->
+          <rect x="365" y="30" width="315" height="160" fill="#FF6B1A" opacity="0.035"/>
+          <text x="522" y="26" font-family="JetBrains Mono" font-size="7.5" fill="#FF6B1A" font-weight="700" letter-spacing="2" text-anchor="middle">SCALE PHASE</text>
+          <text x="207" y="26" font-family="JetBrains Mono" font-size="7.5" fill="#6B7280" font-weight="700" letter-spacing="2" text-anchor="middle">BUILD PHASE</text>
+
+          <!-- ROAS area fill -->
+          <path d="M 50 175 C 160 160, 260 120, 365 85 S 580 48, 680 38 L 680 190 L 50 190 Z"
+                fill="url(#roasFill)"/>
+
+          <!-- CAC curve -->
+          <path d="M 50 65 C 160 80, 260 115, 365 140 S 580 168, 680 175"
+                fill="none" stroke="#0A1F5C" stroke-width="2" stroke-dasharray="5 4" opacity="0.85"/>
+
+          <!-- ROAS curve with glow -->
+          <path d="M 50 175 C 160 160, 260 120, 365 85 S 580 48, 680 38"
+                fill="none" stroke="url(#roasLine)" stroke-width="3.2" stroke-linecap="round"
+                filter="url(#roasGlow)"/>
+
+          <!-- milestone markers ROAS -->
+          <g>
+            <circle cx="50" cy="175" r="5" fill="#fff" stroke="#FF6B1A" stroke-width="2.5"/>
+            <circle cx="260" cy="120" r="5" fill="#fff" stroke="#FF6B1A" stroke-width="2.5"/>
+            <circle cx="470" cy="62" r="5" fill="#fff" stroke="#FF6B1A" stroke-width="2.5"/>
+            <circle cx="680" cy="38" r="6" fill="#FF6B1A" stroke="#fff" stroke-width="2.5"/>
+          </g>
+          <!-- milestone markers CAC -->
+          <g>
+            <circle cx="50" cy="65" r="4" fill="#fff" stroke="#0A1F5C" stroke-width="2"/>
+            <circle cx="680" cy="175" r="4" fill="#0A1F5C" stroke="#fff" stroke-width="2"/>
+          </g>
+
+          <!-- annotation: ROAS endpoint -->
+          <g>
+            <line x1="680" y1="38" x2="640" y2="18" stroke="#FF6B1A" stroke-width="1" opacity="0.5"/>
+            <rect x="555" y="4" width="82" height="22" rx="2" fill="#FF6B1A"/>
+            <text x="596" y="18" font-family="Inter" font-size="9" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0.3">ROAS 3.8×</text>
+          </g>
+          <!-- annotation: CAC endpoint -->
+          <g>
+            <rect x="555" y="178" width="82" height="22" rx="2" fill="#0A1F5C"/>
+            <text x="596" y="192" font-family="Inter" font-size="9" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0.3">CAC −54%</text>
+          </g>
+          <!-- mid annotation (break-even) -->
+          <g>
+            <line x1="260" y1="120" x2="290" y2="100" stroke="#94A3B8" stroke-width="1" stroke-dasharray="2 2"/>
+            <text x="295" y="97" font-family="JetBrains Mono" font-size="7.5" fill="#6B7280" font-weight="600" letter-spacing="1">BREAK-EVEN · M4</text>
+          </g>
+        </svg>
+        <div class="bar-legend" style="border-top:1px solid var(--line); margin-top:3mm; padding-top:4mm;">
+          <span><span class="dot" style="background:#FF6B1A;"></span>BLENDED ROAS LIFT</span>
+          <span><span class="dot" style="background:#0A1F5C;"></span>CAC REDUCTION</span>
+          <span style="margin-left:auto; color:var(--muted);">SOURCE · DIANAPPS CLIENT COHORT '23–'25</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Milestone strip -->
+    <div class="four" style="margin-top:8mm; gap:4mm;">
+      <div class="stat"><div class="n">M0–M2</div><div class="lbl">Audit · Foundations · Tracking Rebuild</div></div>
+      <div class="stat"><div class="n">M3–M4</div><div class="lbl">Break-Even · Channel Scaling Begins</div></div>
+      <div class="stat"><div class="n">M5–M8</div><div class="lbl">Compounding · AEO/GEO Layer Activates</div></div>
+      <div class="stat"><div class="n">M9–M12</div><div class="lbl">Peak ROAS · Full Omni-Channel Stack</div></div>
+    </div>
+
+    <div class="folio">
+      <span class="mark"><span class="dot"></span> DIANAPPS · 2026</span>
+      <span>Proven Performance</span>
+      <span class="num">04</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+             PAGE 4 — THE 18 SERVICES AT A GLANCE
+============================================================ -->
+<section class="page" data-screen-label="05 The 18 Services">
+  <div class="sheet">
+    <header>
+      <span class="eyebrow">The 18 Services</span>
+      <span class="mono">05 / At a Glance</span>
+    </header>
+
+    <h2 class="h1" style="font-size:30pt;">
+      360° Full-Spectrum Marketing<br>— <em>At a Glance.</em>
+    </h2>
+    <p class="lede" style="margin-top:5mm;">
+      18 integrated marketing disciplines. One team. One data layer. One growth system.
+    </p>
+
+    <div class="idx" style="margin-top:10mm;">
+      <div class="svc"><span class="no">01</span><span class="nm">Performance &amp; Paid Media Intelligence</span><span class="arr">→</span></div>
+      <div class="svc"><span class="no">02</span><span class="nm">SEO + AEO + GEO (Search Trifecta)</span><span class="arr">→</span></div>
+      <div class="svc"><span class="no">03</span><span class="nm">Google Ads — Complete Suite</span><span class="arr">→</span></div>
+      <div class="svc"><span class="no">04</span><span class="nm">Meta Ads — Facebook, Instagram, Messenger</span><span class="arr">→</span></div>
+      <div class="svc"><span class="no">05</span><span class="nm">LinkedIn Ads — B2B Demand Generation</span><span class="arr">→</span></div>
+      <div class="svc"><span class="no">06</span><span class="nm">Reddit Ads — Authentic Niche Audiences</span><span class="arr">→</span></div>
+      <div class="svc"><span class="no">07</span><span class="nm">AI-Powered Advertising</span><span class="arr">→</span></div>
+      <div class="svc"><span class="no">08</span><span class="nm">Mobile Growth &amp; ASO</span><span class="arr">→</span></div>
+      <div class="svc"><span class="no">09</span><span class="nm">Social Media Marketing</span><span class="arr">→</span></div>
+      <div class="svc"><span class="no">10</span><span class="nm">Influencer &amp; Creator Marketing</span><span class="arr">→</span></div>
+      <div class="svc"><span class="no">11</span><span class="nm">Multi-Media Content Marketing</span><span class="arr">→</span></div>
+      <div class="svc"><span class="no">12</span><span class="nm">Email, SMS &amp; CRM Automation</span><span class="arr">→</span></div>
+      <div class="svc"><span class="no">13</span><span class="nm">Marketing Analytics &amp; Attribution</span><span class="arr">→</span></div>
+      <div class="svc"><span class="no">14</span><span class="nm">Conversion Rate Optimization (CRO)</span><span class="arr">→</span></div>
+      <div class="svc"><span class="no">15</span><span class="nm">PR &amp; Digital Reputation Management</span><span class="arr">→</span></div>
+      <div class="svc"><span class="no">16</span><span class="nm">Video &amp; Visual Marketing</span><span class="arr">→</span></div>
+      <div class="svc"><span class="no">17</span><span class="nm">Multi-Language &amp; International SEO</span><span class="arr">→</span></div>
+      <div class="svc"><span class="no">18</span><span class="nm">Omni-Channel Orchestration</span><span class="arr">→</span></div>
+    </div>
+
+    <div class="folio">
+      <span class="mark"><span class="dot"></span> DIANAPPS · 2026</span>
+      <span>360° Full-Spectrum Marketing</span>
+      <span class="num">05</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+             PAGE 5 — ROAS CHANNEL PERFORMANCE
+============================================================ -->
+<section class="page" data-screen-label="06 Channel Performance">
+  <div class="sheet">
+    <header>
+      <span class="eyebrow">Channel Performance</span>
+      <span class="mono">06 / ROAS by Channel</span>
+    </header>
+
+    <h2 class="h1" style="font-size:30pt;">
+      ROAS by Channel —<br>DianApps <em>vs Industry Average.</em>
+    </h2>
+    <p class="lede" style="margin-top:5mm;">
+      Across every channel we manage, DianApps consistently delivers ROAS significantly above
+      industry benchmarks — because we engineer outcomes, not activities.
+    </p>
+
+    <div class="chart-wrap" style="margin-top:8mm;">
+      <div class="chart-head">
+        <div>
+          <div class="t">ROAS Delivered vs. Industry Average</div>
+          <div class="s">Return on ad spend · DianApps managed accounts · Rolling 12-mo</div>
+        </div>
+        <div class="chart-kpis">
+          <div class="k"><div class="v">+94%</div><div class="l">Avg Uplift</div></div>
+          <div class="k"><div class="v" style="color:var(--navy);">7/7</div><div class="l">Channels Win</div></div>
+        </div>
+      </div>
+      <div class="bar-legend" style="border-top:none; padding-top:0; padding-bottom:5mm; border-bottom:1px solid var(--line); margin-bottom:3mm;">
+        <span><span class="dot" style="background:#FF6B1A;"></span>DIANAPPS DELIVERED</span>
+        <span><span class="dot" style="background:repeating-linear-gradient(45deg,#CBD5E1 0 2px,#DDE3EC 2px 5px);"></span>INDUSTRY AVERAGE</span>
+        <span style="margin-left:auto; color:var(--muted);">HIGHER · BETTER →</span>
+      </div>
+      <!-- bars -->
+      <!-- values are illustrative visualizations of stated benchmarks in source copy -->
+      <div class="bar-row"><div class="bar-label">Google Ads — Search</div>
+        <div class="bar-track"><div class="bar-a" style="width:82%;"></div><div class="bar-b" style="width:42%;"></div></div>
+        <div class="bar-val">4.1× / 2.1×</div></div>
+
+      <div class="bar-row"><div class="bar-label">Meta Ads (FB/IG)</div>
+        <div class="bar-track"><div class="bar-a" style="width:72%;"></div><div class="bar-b" style="width:38%;"></div></div>
+        <div class="bar-val">3.6× / 1.9×</div></div>
+
+      <div class="bar-row"><div class="bar-label">LinkedIn Ads (B2B)</div>
+        <div class="bar-track"><div class="bar-a" style="width:64%;"></div><div class="bar-b" style="width:30%;"></div></div>
+        <div class="bar-val">3.2× / 1.5×</div></div>
+
+      <div class="bar-row"><div class="bar-label">Reddit Ads</div>
+        <div class="bar-track"><div class="bar-a" style="width:78%;"></div><div class="bar-b" style="width:34%;"></div></div>
+        <div class="bar-val">3.9× / 1.7×</div></div>
+
+      <div class="bar-row"><div class="bar-label">Programmatic Display</div>
+        <div class="bar-track"><div class="bar-a" style="width:58%;"></div><div class="bar-b" style="width:28%;"></div></div>
+        <div class="bar-val">2.9× / 1.4×</div></div>
+
+      <div class="bar-row"><div class="bar-label">Email &amp; CRM Automation</div>
+        <div class="bar-track"><div class="bar-a" style="width:96%;"></div><div class="bar-b" style="width:52%;"></div></div>
+        <div class="bar-val">$36:1 / $18:1</div></div>
+
+      <div class="bar-row"><div class="bar-label">Influencer Marketing</div>
+        <div class="bar-track"><div class="bar-a" style="width:88%;"></div><div class="bar-b" style="width:40%;"></div></div>
+        <div class="bar-val">6.4× / 2.0×</div></div>
+
+      <div class="bar-row"><div class="bar-label">SEO + AEO + GEO</div>
+        <div class="bar-track"><div class="bar-a" style="width:74%;"></div><div class="bar-b" style="width:36%;"></div></div>
+        <div class="bar-val">3.7× / 1.8×</div></div>
+    </div>
+
+    <div class="folio">
+      <span class="mark"><span class="dot"></span> DIANAPPS · 2026</span>
+      <span>ROAS by Channel</span>
+      <span class="num">06</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+      PAGE 6 — SERVICE 01: Performance & Paid Media
+============================================================ -->
+<section class="page" data-screen-label="07 Service 01 Performance">
+  <div class="sheet">
+    <div class="svc-head" style="padding:9mm 14mm 8mm;">
+      <span class="n">Service 01</span>
+      <h2 style="font-size:22pt;">Performance Marketing &amp; Paid Media Intelligence</h2>
+      <div class="sub" style="font-size:11.5pt; margin-top:3mm;">
+        Precision-engineered campaigns across every paid channel — every dollar tracked to revenue, not clicks.
+      </div>
+    </div>
+
+    <p class="body" style="max-width:170mm; margin-top:0;">
+      Performance marketing is the engine of customer acquisition. DianApps manages the full paid
+      media stack with a single mandate: maximize attributable ROI on every dollar of ad spend.
+      We don't manage campaigns; we engineer revenue machines.
+    </p>
+
+    <div class="four" style="margin-top:5mm;">
+      <div class="stat"><div class="n">3.8×</div><div class="lbl">Avg. Blended ROAS</div></div>
+      <div class="stat"><div class="n">54%</div><div class="lbl">CAC Reduction</div></div>
+      <div class="stat"><div class="n">$2B<small>+</small></div><div class="lbl">Revenue Attributed</div></div>
+      <div class="stat"><div class="n">40<small>+</small></div><div class="lbl">Active Ad Platforms</div></div>
+    </div>
+
+    <div class="two" style="margin-top:7mm;">
+      <div>
+        <div class="subh"><span class="tag">01.1</span> Programmatic &amp; Display Advertising</div>
+        <p class="body" style="font-size:9.5pt;">
+          Real-time bidding (RTB) across the world's leading DSPs — Google DV360, The Trade Desk, Amazon DSP, Xandr, MediaMath — with audience segmentation, frequency capping, and brand safety as a unified strategy.
+        </p>
+        <ul class="blist" style="margin-top:3mm;">
+          <li>Dynamic Creative Optimization auto-serving top variants by audience, device, and daypart</li>
+          <li>Cross-channel frequency management preventing fatigue and bid inflation</li>
+          <li>Pre-bid brand safety: keyword blocklists and domain exclusions</li>
+        </ul>
+      </div>
+      <div>
+        <div class="subh"><span class="tag">01.2</span> Shopping &amp; eCommerce Ads</div>
+        <ul class="blist">
+          <li>Google Shopping, PMAX, Meta Catalog Ads, Pinterest Shopping, Amazon Ads</li>
+          <li>Product feed optimization: titles, GTINs, custom labels, pricing signals</li>
+          <li>Smart Shopping → PMAX migration with audience signal transfer</li>
+          <li>Dynamic retargeting with product-level ROAS bidding</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="two" style="margin-top:6mm;">
+      <div>
+        <div class="subh"><span class="tag">01.3</span> Paid Search — Google &amp; Bing PPC</div>
+        <p class="body" style="font-size:9.5pt;">
+          Intent-first search on granular keyword architecture, Quality Score optimization, and AI-assisted Smart Bidding — engineered for max conversion at min CPA.
+        </p>
+        <ul class="blist" style="margin-top:3mm;">
+          <li>SKAG/STAG structures with match-type hierarchy and negative keyword discipline</li>
+          <li>Performance Max with asset group optimization and audience signal engineering</li>
+          <li>Quality Score engineering: 20–40% CPC reduction in 90 days</li>
+          <li>Enhanced Conversions &amp; Consent Mode V2 — accurate in a post-cookie world</li>
+        </ul>
+      </div>
+      <div>
+        <div class="subh"><span class="tag">01.4</span> Native &amp; Contextual Advertising</div>
+        <ul class="blist">
+          <li>Taboola, Outbrain, Yahoo Native, Revcontent, TripleLift</li>
+          <li>Editorial-match native ads driving qualified traffic without ad blindness</li>
+          <li>Contextual audience targeting without third-party cookie reliance</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="guarantee" style="margin-top:6mm; padding:5mm;">
+      <div class="tag">⚡ Performance<br>Guarantee</div>
+      <p style="font-size:9.5pt;">
+        DianApps commits to contractual ROAS and CAC targets. We don't bill for activity — we deliver outcomes. If we miss agreed benchmarks in the first 90 days, we work at cost until we hit them.
+      </p>
+    </div>
+
+    <div class="folio">
+      <span class="mark"><span class="dot"></span> DIANAPPS · 2026</span>
+      <span>Performance &amp; Paid Media</span>
+      <span class="num">07</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+                  PAGE 7 — Google Ads
+============================================================ -->
+<section class="page" data-screen-label="08 Service 02 Google Ads">
+  <div class="sheet">
+    <div class="svc-head">
+      <span class="n">Service 02</span>
+      <h2>Google Ads — Complete Suite</h2>
+      <div class="sub">
+        Search · Display · YouTube · Performance Max — the world's highest-intent advertising
+        platform, operated at expert level.
+      </div>
+    </div>
+
+    <p class="body" style="max-width:170mm;">
+      Google processes 8.5 billion searches per day. We capture the most commercially valuable
+      fraction of that intent — at the right CPC, with the right message, at the right moment in
+      the buyer's journey. DianApps is a certified Google Partner operating every Google ad product.
+    </p>
+
+    <div class="two" style="margin-top:8mm;">
+      <div>
+        <div class="subh"><span class="tag">Types</span> Campaign Types We Master</div>
+        <ul class="blist">
+          <li>Search Campaigns — keyword-targeted, intent-matched, highest ROI in most verticals</li>
+          <li>Display Network — visual ads across 35M+ websites, brand awareness at unmatched scale</li>
+          <li>YouTube Ads — skippable, non-skippable, bumper, and masthead formats</li>
+          <li>Performance Max — AI-driven across Search, Display, YouTube, Gmail, Maps, Discover</li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="subh"><span class="tag">Ops</span> Weekly Management Activities</div>
+        <ul class="blist">
+          <li>Daily bid adjustments: device, location, audience, ad schedule, match type</li>
+          <li>RSA headline/description combination testing with CTR and CVR as primary signals</li>
+          <li>Conversion Tracking Audit: GTM, Enhanced Conversions, Consent Mode V2</li>
+          <li>Weekly negative keyword mining from search term reports</li>
+        </ul>
+      </div>
+    </div>
+
+    <div style="margin-top:10mm;">
+      <div class="subh"><span class="tag">Edge</span> What Separates Our Google Ads</div>
+      <div class="three">
+        <div class="p-card">
+          <span class="num">AUDIENCE LAYER</span>
+          <h4>Strategy, Not Stacking</h4>
+          <p class="body">In-market, affinity, remarketing, customer match — applied as bid modifiers, not blunt targeting.</p>
+        </div>
+        <div class="p-card">
+          <span class="num">LANDING PAGE</span>
+          <h4>Message-Match Analysis</h4>
+          <p class="body">Alignment between ad creative and destination page for maximum Quality Score.</p>
+        </div>
+        <div class="p-card">
+          <span class="num">SMART BIDDING</span>
+          <h4>Calibrated by Funnel Stage</h4>
+          <p class="body">Target CPA, Target ROAS, Maximize Conversions — each tuned to the stage, not the platform default.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="toolbar">
+      <span>◆ Google Ads</span><span>◆ SA360</span><span>◆ GA4</span><span>◆ Google Tag Manager</span>
+      <span>◆ Looker Studio</span><span>◆ Google Merchant Center</span><span>◆ Keyword Planner</span>
+    </div>
+
+    <div class="folio">
+      <span class="mark"><span class="dot"></span> DIANAPPS · 2026</span>
+      <span>Google Ads — Complete Suite</span>
+      <span class="num">08</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+                   PAGE 8 — Meta Ads
+============================================================ -->
+<section class="page" data-screen-label="09 Service 03 Meta">
+  <div class="sheet">
+    <div class="svc-head">
+      <span class="n">Service 03</span>
+      <h2>Meta Ads — Facebook · Instagram · Messenger</h2>
+      <div class="sub">
+        3.27 billion daily active users. Precision targeting at civilizational scale.
+        Creative IS the targeting.
+      </div>
+    </div>
+
+    <div class="four" style="margin-top:2mm;">
+      <div class="stat"><div class="n">3.27B</div><div class="lbl">Daily Active Users</div></div>
+      <div class="stat"><div class="n">3.6×</div><div class="lbl">Our Avg. Meta ROAS</div></div>
+      <div class="stat"><div class="n">78%</div><div class="lbl">Campaigns Beat Industry CPA</div></div>
+      <div class="stat"><div class="n">2.8×</div><div class="lbl">UGC vs Studio CVR Lift</div></div>
+    </div>
+
+    <div class="two" style="margin-top:10mm;">
+      <div>
+        <div class="subh"><span class="tag">Services</span> Meta Campaign Services</div>
+        <ul class="blist">
+          <li>Advantage+ Shopping Campaigns with asset diversity to prevent creative fatigue</li>
+          <li>Prospecting: broad audience, lookalike modeling from high-LTV seed lists</li>
+          <li>Retargeting funnels: multi-stage sequences with progressive offer escalation</li>
+          <li>Lead Gen Ads with CRM integration, webhook delivery, and immediate nurture triggers</li>
+          <li>Conversion API (CAPI) — server-side event matching recovering 30–45% of lost iOS conversion data</li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="subh"><span class="tag">Philosophy</span> Meta Creative Philosophy</div>
+        <p class="body">
+          On Meta, creative is the primary targeting lever. We build creative systems, not
+          individual ads — testing hooks, formats, and narratives systematically, with a documented
+          hypothesis-to-winner pipeline that scales what works and kills what doesn't.
+        </p>
+        <ul class="blist" style="margin-top:4mm;">
+          <li>Static vs video, UGC vs produced, short vs long copy, single vs carousel</li>
+          <li>UGC consistently outperforms studio content by 2.8× on conversion rate</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="toolbar">
+      <span>◆ Meta Ads Manager</span><span>◆ Advantage+ Catalog</span><span>◆ CAPI</span><span>◆ Creative Hub</span>
+    </div>
+
+    <div class="folio">
+      <span class="mark"><span class="dot"></span> DIANAPPS · 2026</span>
+      <span>Meta Ads — FB · IG · Messenger</span>
+      <span class="num">09</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+         PAGE 9 — LinkedIn · Reddit · AI Powered
+============================================================ -->
+<section class="page" data-screen-label="10 Services 04-06">
+  <div class="sheet">
+    <div class="svc-head">
+      <span class="n">Services 04 – 06</span>
+      <h2>LinkedIn · Reddit · AI-Powered Ads</h2>
+      <div class="sub">Three specialist channels. One unified growth intelligence layer.</div>
+    </div>
+
+    <div class="two">
+      <div>
+        <div class="subh"><span class="tag">04</span> LinkedIn Ads</div>
+        <p class="body">Target by job title, seniority, company, industry, and skill — the only B2B platform where account-based marketing works at true scale.</p>
+        <ul class="blist" style="margin-top:4mm;">
+          <li>Sponsored Content: single image, carousel, and video in the LinkedIn feed</li>
+          <li>Message Ads: 3× higher open rate than email for B2B decision-makers</li>
+          <li>Lead Gen Forms: 75% less form friction with LinkedIn profile pre-fill</li>
+          <li>ABM: target named accounts from your ICP list with coordinated ad sequences</li>
+          <li>Matched Audiences: upload CRM contacts and reach exact prospects</li>
+        </ul>
+        <div class="toolbar"><span>◆ LinkedIn Campaign Manager</span><span>◆ HubSpot</span><span>◆ Salesforce</span></div>
+      </div>
+
+      <div>
+        <div class="subh"><span class="tag">05</span> Reddit Ads</div>
+        <p class="body">73M daily active users. 100,000+ active communities. The internet's most engaged, opinionated, research-driven audience — and the most underpriced ad inventory in paid media.</p>
+        <ul class="blist" style="margin-top:4mm;">
+          <li>Subreddit targeting: r/personalfinance for fintech, r/learnprogramming for dev tools</li>
+          <li>Interest &amp; Keyword targeting capturing in-context purchase intent</li>
+          <li>Promoted Posts: native-format ads with comment sections for authentic engagement</li>
+          <li>Lower CPMs and less competitive auctions = disproportionate ROI for brands that get it right</li>
+        </ul>
+        <div class="toolbar"><span>◆ Reddit Ads Manager</span><span>◆ Reddit Pixel</span><span>◆ Reddit Pro</span></div>
+      </div>
+    </div>
+
+    <div style="margin-top:8mm;">
+      <div class="subh"><span class="tag">06</span> AI-Powered Ads</div>
+      <p class="body">AI is not a feature we add — it is the operating system through which every campaign decision flows. Machine learning at every touchpoint where human decision-making was the bottleneck.</p>
+      <div class="three" style="margin-top:4mm;">
+        <ul class="blist">
+          <li>AI creative generation: thousands of ad variants tested systematically</li>
+          <li>Predictive audience modeling from first-party CRM and behavioral data</li>
+        </ul>
+        <ul class="blist">
+          <li>Smart Bidding calibrated with first-party signals and offline conversion imports</li>
+          <li>Conversational Ad Formats for Google AI Overviews and Microsoft Copilot</li>
+        </ul>
+        <ul class="blist">
+          <li>ML-powered anomaly detection triggering automated corrective actions in real time</li>
+        </ul>
+      </div>
+      <div class="toolbar">
+        <span>◆ Google Ads AI</span><span>◆ Meta Advantage+</span><span>◆ Smartly.io</span><span>◆ Persado</span>
+      </div>
+    </div>
+
+    <div class="folio">
+      <span class="mark"><span class="dot"></span> DIANAPPS · 2026</span>
+      <span>LinkedIn · Reddit · AI Ads</span>
+      <span class="num">10</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+              PAGE 10 — SEO + AEO + GEO Trifecta
+============================================================ -->
+<section class="page" data-screen-label="11 Search Trifecta">
+  <div class="sheet">
+    <div class="svc-head">
+      <span class="n">Service 07</span>
+      <h2>SEO + AEO + GEO — The Search Trifecta</h2>
+      <div class="sub">
+        Search Engine Optimization · Answer Engine Optimization · Generative Engine Optimization.
+        The trifecta of modern search visibility — mastered at every layer.
+      </div>
+    </div>
+
+    <p class="body" style="max-width:170mm;">
+      The search landscape has irreversibly fragmented into three distinct visibility channels.
+      Brands that master only traditional SEO now capture less than 60% of available search
+      visibility. DianApps delivers all three — as a coordinated strategy, not three separate service lines.
+    </p>
+
+    <div class="three" style="margin-top:10mm;">
+      <div class="p-card">
+        <span class="num">LAYER 01 · FOUNDATION</span>
+        <h4>SEO</h4>
+        <ul>
+          <li>Core Web Vitals: LCP &lt;2.5s, CLS &lt;0.1 across all URLs</li>
+          <li>Technical SEO: crawlability, log file analysis, schema markup</li>
+          <li>Topical authority mapping with comprehensive content clusters</li>
+          <li>E-E-A-T signals, link acquisition via digital PR and HARO</li>
+          <li>JavaScript SEO — rendering audit &amp; dynamic rendering strategy</li>
+        </ul>
+        <div class="mono" style="font-size:7.5pt; margin-top:2mm;">◆ Ahrefs &nbsp;◆ Semrush &nbsp;◆ Screaming Frog<br>◆ Surfer &nbsp;◆ BrightEdge</div>
+      </div>
+
+      <div class="p-card" style="border-left:2px solid var(--navy);">
+        <span class="num" style="color:var(--navy);">LAYER 02 · ANSWER ENGINES</span>
+        <h4>AEO</h4>
+        <ul>
+          <li>Featured snippet domination: paragraph, list, table, video snippets</li>
+          <li>Google AI Overview optimization — structured, citation-ready</li>
+          <li>People Also Ask architecture — question-intent mapping</li>
+          <li>Voice search optimization for conversational &amp; local queries</li>
+          <li>41% of queries are now answered without a click — we capture that</li>
+        </ul>
+        <div class="mono" style="font-size:7.5pt; margin-top:2mm;">◆ Search Console &nbsp;◆ Ahrefs<br>◆ Authoritas</div>
+      </div>
+
+      <div class="p-card" style="border-left:2px solid var(--ink);">
+        <span class="num" style="color:var(--ink);">LAYER 03 · GENERATIVE AI</span>
+        <h4>GEO</h4>
+        <ul>
+          <li>LLM citation tracking — which AI systems cite your brand</li>
+          <li>AI-referenced content formatted for maximum ingestion probability</li>
+          <li>Brand authority publishing to sources LLMs weight heavily</li>
+          <li>Competitive displacement: engineering content to replace competitor AI citations</li>
+          <li>ChatGPT, Gemini, Perplexity, Claude — all monitored and targeted</li>
+        </ul>
+        <div class="mono" style="font-size:7.5pt; margin-top:2mm;">◆ Perplexity &nbsp;◆ ChatGPT &nbsp;◆ Gemini<br>◆ Claude &nbsp;◆ Bing Copilot</div>
+      </div>
+    </div>
+
+    <div class="folio">
+      <span class="mark"><span class="dot"></span> DIANAPPS · 2026</span>
+      <span>Search Trifecta — SEO · AEO · GEO</span>
+      <span class="num">11</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+              PAGE 11 — Multi-Language SEO
+============================================================ -->
+<section class="page" data-screen-label="12 International SEO">
+  <div class="sheet">
+    <div class="svc-head">
+      <span class="n">Service 08</span>
+      <h2>Multi-Language &amp; International SEO</h2>
+      <div class="sub">
+        True localization — not translation. Cultural fluency that converts across 47+ languages
+        and 90+ country-level strategies.
+      </div>
+    </div>
+
+    <div class="four" style="margin-top:2mm;">
+      <div class="stat"><div class="n">47<small>+</small></div><div class="lbl">Languages Supported</div></div>
+      <div class="stat"><div class="n">90<small>+</small></div><div class="lbl">Country-Level Strategies</div></div>
+      <div class="stat"><div class="n">68%</div><div class="lbl">Avg. Organic Traffic Lift in New Markets</div></div>
+      <div class="stat"><div class="n">12<small> mo</small></div><div class="lbl">Avg. Time to Market Leadership</div></div>
+    </div>
+
+    <div class="two" style="margin-top:10mm;">
+      <div>
+        <div class="subh"><span class="tag">Services</span> International SEO Services</div>
+        <ul class="blist">
+          <li>Market Entry Strategy: country-by-country competitive analysis and domain structure decisions</li>
+          <li>Hreflang Architecture: technically flawless implementation preventing duplicate content penalties</li>
+          <li>Multilingual Keyword Research: native-speaker researchers — direct translation misses 60–80% of local searches</li>
+          <li>Localized Content: native-language writers in Arabic, French, Spanish, German, Japanese, Hindi, Portuguese, Mandarin, 40+ others</li>
+          <li>Local Link Building: in-market digital PR campaigns building country-level domain authority</li>
+        </ul>
+      </div>
+      <div>
+        <div class="subh"><span class="tag">Technical</span> Technical Foundation</div>
+        <ul class="blist">
+          <li>ccTLD vs subdirectory vs subdomain strategy — evidence-based recommendation per market</li>
+          <li>International Search Console geotargeting configuration</li>
+          <li>Google Business Profile (International) — multi-location management in each market</li>
+          <li>NAP consistency across international directories for local pack visibility</li>
+        </ul>
+        <div class="toolbar"><span>◆ Ahrefs</span><span>◆ Semrush</span><span>◆ DeepL</span><span>◆ Smartling</span><span>◆ Lokalise</span></div>
+      </div>
+    </div>
+
+    <div style="margin-top:8mm;">
+      <div class="subh"><span class="tag">Coverage</span> Languages We Cover</div>
+      <p class="body" style="font-size:11pt; line-height:1.7;">
+        Arabic · French · Spanish · German · Japanese · Hindi · Portuguese · Mandarin · Korean ·
+        Dutch · Italian · Russian · Turkish <span class="mono" style="color:var(--orange); font-weight:600;">+ 33 more</span>
+      </p>
+    </div>
+
+    <div class="folio">
+      <span class="mark"><span class="dot"></span> DIANAPPS · 2026</span>
+      <span>International SEO · 47+ Languages</span>
+      <span class="num">12</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+                  PAGE 12 — Mobile Growth & ASO
+============================================================ -->
+<section class="page" data-screen-label="13 Mobile Growth">
+  <div class="sheet">
+    <div class="svc-head">
+      <span class="n">Service 09</span>
+      <h2>Mobile Growth &amp; App Marketing</h2>
+      <div class="sub">
+        ASO · User Acquisition · Attribution · Deep Linking · Retention. Every install engineered
+        to become a revenue event.
+      </div>
+    </div>
+
+    <p class="body" style="max-width:170mm;">
+      Mobile is the primary computing platform for 60%+ of your audience. DianApps delivers the
+      complete mobile growth stack: from App Store Optimization that reduces CPI before a single
+      ad is bought, to deep linking that eliminates friction at every conversion step.
+    </p>
+
+    <div class="two" style="margin-top:8mm;">
+      <div>
+        <div class="subh"><span class="tag">ASO</span> App Store Optimization</div>
+        <ul class="blist">
+          <li>App-store-specific keyword research for App Store and Google Play</li>
+          <li>Title, subtitle, short and long description optimization</li>
+          <li>Icon A/B testing, screenshot optimization, preview video production</li>
+          <li>Ratings &amp; reviews strategy: 4.2+ star maintenance protocols</li>
+        </ul>
+        <div class="toolbar"><span>◆ AppFollow</span><span>◆ Sensor Tower</span><span>◆ AppTweak</span><span>◆ MobileAction</span></div>
+      </div>
+
+      <div>
+        <div class="subh"><span class="tag">UA</span> User Acquisition Campaigns</div>
+        <ul class="blist">
+          <li>Google UAC/PMAX App campaigns with SKAN-compliant tracking</li>
+          <li>Apple Search Ads (Basic and Advanced)</li>
+          <li>Meta Advantage+ App Install campaigns</li>
+          <li>TikTok for Business App Install — creative-led UA at scale</li>
+          <li>Unity Ads, IronSource, AppLovin MAX for rewarded placements</li>
+        </ul>
+      </div>
+    </div>
+
+    <div style="margin-top:8mm;">
+      <div class="subh"><span class="tag">Attribution</span> Mobile Attribution &amp; Fraud Protection</div>
+      <ul class="blist">
+        <li>Multi-touch SDK attribution connecting every impression, click, install, and in-app event to its originating source</li>
+        <li>SKAN/iOS Privacy Compliance: SKAdNetwork management and ATT-consent measurement</li>
+        <li>Mobile Fraud Protection: install authentication, click flood detection, SDK spoofing prevention</li>
+        <li>Deep Linking &amp; Deferred Deep Linking: 2–5× conversion lift vs standard links</li>
+      </ul>
+      <div class="toolbar"><span>◆ AppsFlyer</span><span>◆ Adjust</span><span>◆ Branch</span><span>◆ Firebase</span><span>◆ Amplitude</span></div>
+    </div>
+
+    <div class="folio">
+      <span class="mark"><span class="dot"></span> DIANAPPS · 2026</span>
+      <span>Mobile Growth &amp; ASO</span>
+      <span class="num">13</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+               PAGE 13 — Social & Influencer
+============================================================ -->
+<section class="page" data-screen-label="14 Social Influencer">
+  <div class="sheet">
+    <div class="svc-head">
+      <span class="n">Services 10 – 11</span>
+      <h2>Social Media &amp; Influencer Marketing</h2>
+      <div class="sub">Platform-native storytelling. Creator-driven performance. Measured to revenue.</div>
+    </div>
+
+    <div class="two" style="grid-template-columns: 1fr; gap: 7mm;">
+      <div style="display:grid; grid-template-columns: 60mm 1fr; gap:6mm; align-items:start;">
+        <div>
+          <div class="subh"><span class="tag">10</span> Social Media — Platform Strategy</div>
+          <p class="body" style="font-size:9pt; margin-top:2mm;">Platform-native storytelling tuned to each algorithm's reach and intent profile.</p>
+          <div class="subh" style="margin-top:5mm;"><span class="tag">Commerce</span> Social Commerce</div>
+          <p class="body" style="font-size:9pt;">Instagram Shopping, TikTok Shop, Pinterest Rich Pins, YouTube Shopping.</p>
+        </div>
+        <ul class="blist" style="font-size:9pt;">
+          <li>Instagram: Reels (60% of reach), Stories, Carousels, Shopping for conversion</li>
+          <li>TikTok: 7–30s hooks, trending audio, duets/stitches, TikTok Shop integration</li>
+          <li>LinkedIn: long-form posts, employee advocacy, newsletters, document posts</li>
+          <li>YouTube: how-to content, product demos, Shorts for algorithm amplification</li>
+          <li>Pinterest: Idea Pins, product Rich Pins, seasonal collections</li>
+          <li>X (Twitter): real-time brand voice, trending topic participation, PR amplification</li>
+          <li>WhatsApp/Telegram: broadcast lists, community channels, automated support flows</li>
+        </ul>
+      </div>
+
+      <div style="display:grid; grid-template-columns: 60mm 1fr; gap:6mm; align-items:start;">
+        <div>
+          <div class="subh"><span class="tag">11</span> Influencer Marketing — Performance-Driven</div>
+          <p class="body" style="font-size:9pt; margin-top:2mm;">Measured to revenue, not reach. <b>6.4× avg influencer ROAS.</b> 84% audience authenticity score.</p>
+          <div class="toolbar" style="margin-top:5mm; padding-top:3mm;"><span>◆ CreatorIQ</span><span>◆ Grin</span><span>◆ AspireIQ</span><span>◆ Traackr</span><span>◆ Upfluence</span></div>
+        </div>
+        <ul class="blist" style="font-size:9pt;">
+          <li>Nano (1K–10K): highest engagement, hyper-local trust, lowest CPM</li>
+          <li>Micro (10K–100K): niche authority, high authenticity — best ROI tier</li>
+          <li>Macro (100K–1M): broad reach, strong credibility, premium placement</li>
+          <li>Mega (1M+): massive awareness for IPO-level launches</li>
+          <li>AI-powered creator discovery with fake follower analysis and brand safety review</li>
+          <li>Revenue-level ROI: unique UTMs, discount codes, and affiliate links per creator</li>
+          <li>UGC Repurposing as paid media: typically 2–4× studio content performance</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="folio">
+      <span class="mark"><span class="dot"></span> DIANAPPS · 2026</span>
+      <span>Social &amp; Influencer</span>
+      <span class="num">14</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+                PAGE 14 — Content Marketing
+============================================================ -->
+<section class="page" data-screen-label="15 Content Marketing">
+  <div class="sheet">
+    <div class="svc-head">
+      <span class="n">Service 12</span>
+      <h2>Multi-Media Content Marketing</h2>
+      <div class="sub">
+        The authority engine that powers every channel. Content that ranks, converts, earns
+        citations, and compounds over time.
+      </div>
+    </div>
+
+    <div class="three" style="margin-top:2mm;">
+      <div>
+        <div class="subh"><span class="tag">Editorial</span> Long-Form</div>
+        <ul class="blist">
+          <li>Pillar pages (2,000–8,000 words) targeting transactional cluster keywords</li>
+          <li>Original research and data studies attracting high-authority backlinks</li>
+          <li>Industry reports and whitepapers for lead generation</li>
+          <li>Case studies, comparison pages, and competitor alternative content</li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="subh"><span class="tag">Video</span> Visual Content</div>
+        <ul class="blist">
+          <li>Explainer videos (60–120s) for product education and paid media creative</li>
+          <li>Short-form vertical video: Reels, TikToks, Shorts — platform algorithm optimized</li>
+          <li>Infographics, interactive calculators, data visualizations for PR</li>
+          <li>Webinars and live streams for B2B audience engagement</li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="subh"><span class="tag">Audio</span> Podcast Content</div>
+        <ul class="blist">
+          <li>Branded podcast production: strategy, recording, editing, distribution</li>
+          <li>Podcast advertising: host-read ad placements in targeted categories</li>
+          <li>Audio SEO: episode metadata and transcription optimization</li>
+          <li>AI-generated audio content for scalable educational series</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="toolbar">
+      <span>◆ Surfer SEO</span><span>◆ Clearscope</span><span>◆ BuzzSumo</span><span>◆ Descript</span><span>◆ Riverside.fm</span>
+    </div>
+
+    <div class="folio">
+      <span class="mark"><span class="dot"></span> DIANAPPS · 2026</span>
+      <span>Content · Email &amp; CRM</span>
+      <span class="num">15</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+           PAGE 15 — Email / SMS / CRM (deep)
+============================================================ -->
+<section class="page" data-screen-label="16 Email CRM Detail">
+  <div class="sheet">
+    <header>
+      <span class="eyebrow">Service 13 · Lifecycle Systems</span>
+      <span class="mono">16 / Email · SMS · CRM</span>
+    </header>
+
+    <div class="svc-head" style="margin-top:2mm;">
+      <span class="n">Service 13</span>
+      <h2>Email, SMS &amp; CRM Automation</h2>
+      <div class="sub">
+        The highest-ROI channel in marketing — when engineered as a precision lifecycle system.
+        $36 returned per $1 invested. Lifecycle precision — engineered for compounding LTV.
+      </div>
+    </div>
+
+    <div class="four" style="margin-top:5mm;">
+      <div class="stat"><div class="n">$36:1</div><div class="lbl">Email Marketing ROI</div></div>
+      <div class="stat"><div class="n">38.4%</div><div class="lbl">Our Avg. Email Open Rate</div></div>
+      <div class="stat"><div class="n">94.2%</div><div class="lbl">WhatsApp Read Rate</div></div>
+      <div class="stat"><div class="n">3.2×</div><div class="lbl">LTV — Orchestrated vs Siloed</div></div>
+    </div>
+
+    <div class="two" style="margin-top:7mm;">
+      <div>
+        <div class="subh"><span class="tag">Email</span> Email Marketing Services</div>
+        <ul class="blist">
+          <li>List Architecture &amp; Segmentation: behavioral, purchase history, engagement tier</li>
+          <li>Lifecycle Automation: welcome series, onboarding drips, post-purchase flows, win-back</li>
+          <li>Transactional Email Optimization as retention and upsell touchpoints</li>
+          <li>Email Deliverability Engineering: SPF, DKIM, DMARC, IP warming, inbox placement</li>
+          <li>A/B Testing: subject line, send time, content format, CTA — statistically rigorous</li>
+        </ul>
+        <div class="toolbar">
+          <span>◆ Klaviyo</span><span>◆ Braze</span><span>◆ HubSpot</span><span>◆ Mailchimp</span><span>◆ Iterable</span><span>◆ ActiveCampaign</span>
+        </div>
+      </div>
+
+      <div>
+        <div class="subh"><span class="tag">SMS</span> SMS &amp; WhatsApp Marketing</div>
+        <ul class="blist">
+          <li>Transactional and promotional SMS with TCPA/GDPR opt-in compliance</li>
+          <li>WhatsApp Business API for conversational commerce and support automation</li>
+          <li>94.2% WhatsApp read rate vs 21.3% average email open rate</li>
+          <li>Two-way SMS: keyword triggers, shortcode campaigns, conversation workflows</li>
+          <li>SMS drip campaigns for appointment reminders, flash sales, loyalty programs</li>
+        </ul>
+        <div class="toolbar"><span>◆ Twilio</span><span>◆ Attentive</span><span>◆ Postscript</span><span>◆ Customer.io</span></div>
+      </div>
+    </div>
+
+    <div class="folio">
+      <span class="mark"><span class="dot"></span> DIANAPPS · 2026</span>
+      <span>Email · SMS · CRM</span>
+      <span class="num">16</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+            PAGE 16 — Analytics & Attribution
+============================================================ -->
+<section class="page" data-screen-label="17 Analytics Attribution">
+  <div class="sheet">
+    <div class="svc-head">
+      <span class="n">Service 14</span>
+      <h2>Marketing Analytics &amp; Attribution</h2>
+      <div class="sub">
+        The intelligence layer connecting all channels. Measurement that drives decisions — not
+        dashboards that report the past.
+      </div>
+    </div>
+
+    <div class="two" style="margin-top:2mm;">
+      <div>
+        <div class="subh"><span class="tag">Analytics</span> Analytics Services</div>
+        <ul class="blist">
+          <li>GA4 full implementation: event taxonomy, conversion definition, Looker Studio dashboards built to your KPIs</li>
+          <li>Server-Side Tagging: GTM server-side container for improved data accuracy in cookie-restricted environments</li>
+          <li>Cohort Analysis &amp; LTV Modeling: identifying channels delivering highest-value customers, not just most customers</li>
+          <li>Marketing Mix Modeling (MMM): econometric modeling quantifying every marketing variable's contribution to revenue</li>
+        </ul>
+        <div class="toolbar">
+          <span>◆ GA4</span><span>◆ BigQuery</span><span>◆ Looker Studio</span><span>◆ Tableau</span><span>◆ Triple Whale</span><span>◆ Northbeam</span>
+        </div>
+      </div>
+
+      <div>
+        <div class="subh"><span class="tag">Models</span> Attribution Models We Deploy</div>
+        <ul class="blist">
+          <li>Last-Click &amp; First-Click for directional benchmarking</li>
+          <li>Linear and Time Decay for full-journey understanding</li>
+          <li>Data-Driven Attribution (DDA) for mature accounts with conversion volume</li>
+          <li>Marketing Mix Modeling for enterprise multi-channel and offline analysis</li>
+          <li>Incrementality Testing — the most accurate causal measurement possible</li>
+        </ul>
+        <div class="toolbar"><span>◆ Rockerbox</span><span>◆ Northbeam</span><span>◆ Supermetrics</span><span>◆ Power BI</span></div>
+      </div>
+    </div>
+
+    <div class="folio">
+      <span class="mark"><span class="dot"></span> DIANAPPS · 2026</span>
+      <span>Analytics &amp; Attribution</span>
+      <span class="num">17</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+         PAGE 18 — Service 15 · CRO (dedicated)
+============================================================ -->
+<section class="page" data-screen-label="18 Conversion Rate Optimization">
+  <div class="sheet">
+    <div class="svc-head" style="margin-top:2mm;">
+      <span class="n">Service 15</span>
+      <h2>Conversion Rate Optimization (CRO)</h2>
+      <div class="sub">Doubling CRO is worth more than doubling traffic — at zero acquisition cost.</div>
+    </div>
+
+    <div class="pullquote" style="margin-top:6mm;">
+      A 1% increase in conversion rate on a site doing $1M/month is $120,000 in additional annual
+      revenue — from the same traffic. DianApps treats CRO as a scientific discipline: hypothesis-driven,
+      statistically powered, and continuously iterated.
+    </div>
+
+    <div style="margin-top:10mm;">
+      <div class="subh"><span class="tag">Method</span> 5-Step CRO Methodology</div>
+      <div class="five" style="display:grid; grid-template-columns:repeat(3,1fr); gap:5mm; margin-top:5mm;">
+        <div class="p-card"><span class="num">STEP 1</span><h4 style="font-size:12pt;">Research</h4><p class="body" style="font-size:9.5pt;">GA4 funnel analysis, heatmaps, session recordings, form analytics, UX audit.</p></div>
+        <div class="p-card"><span class="num">STEP 2</span><h4 style="font-size:12pt;">Hypothesis</h4><p class="body" style="font-size:9.5pt;">Psych-backed hypotheses ranked by effort, impact, confidence.</p></div>
+        <div class="p-card"><span class="num">STEP 3</span><h4 style="font-size:12pt;">Test Design</h4><p class="body" style="font-size:9.5pt;">Sample size, duration, confidence threshold set before launch.</p></div>
+      </div>
+      <div class="five" style="display:grid; grid-template-columns:repeat(2,1fr); gap:5mm; margin-top:5mm; max-width: calc(66.66% - 2.5mm);">
+        <div class="p-card"><span class="num">STEP 4</span><h4 style="font-size:12pt;">Implementation</h4><p class="body" style="font-size:9.5pt;">Developer-ready specs, cross-browser QA, GA4 event verification.</p></div>
+        <div class="p-card"><span class="num">STEP 5</span><h4 style="font-size:12pt;">Analysis</h4><p class="body" style="font-size:9.5pt;">Statistical significance, segmented by device/source/cohort.</p></div>
+      </div>
+    </div>
+
+    <div class="toolbar" style="margin-top:10mm;">
+      <span>◆ VWO</span><span>◆ Optimizely</span><span>◆ Google Optimize</span><span>◆ Hotjar</span><span>◆ Microsoft Clarity</span><span>◆ Convert</span>
+    </div>
+
+    <div class="folio">
+      <span class="mark"><span class="dot"></span> DIANAPPS · 2026</span>
+      <span>Conversion Rate Optimization</span>
+      <span class="num">18</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+         PAGE 17 — PR · Video · (Services 16–17 recap)
+============================================================ -->
+<section class="page" data-screen-label="19 PR Video">
+  <div class="sheet">
+    <div class="svc-head">
+      <span class="n">Services 16 – 17</span>
+      <h2>PR · Video · Multi-Language SEO</h2>
+      <div class="sub">Visibility you can't buy — credibility that compounds. PR integrated into the full marketing system.</div>
+    </div>
+
+    <div style="display:flex; flex-direction:column; gap:8mm; margin-top:4mm;">
+      <div>
+        <div class="subh"><span class="tag">16</span> PR &amp; Digital Reputation</div>
+        <p class="body">Visibility you can't buy — credibility that compounds. PR integrated into the full marketing system.</p>
+        <ul class="blist" style="margin-top:4mm; columns:2; column-gap:10mm;">
+          <li>Digital PR &amp; Earned Media: newsworthy content distributed to tier-1 publications</li>
+          <li>Link Acquisition via PR: editorial placements generating high-authority backlinks</li>
+          <li>HARO/Connectively: expert source positioning for founders and executives</li>
+          <li>Online Reputation Management: review monitoring, negative sentiment suppression, brand SERP optimization</li>
+          <li>Crisis Communications: real-time monitoring and rapid response protocols</li>
+          <li>Podcast &amp; Speaking PR: guest appearances and conference speaking opportunities</li>
+        </ul>
+        <div class="toolbar"><span>◆ Muck Rack</span><span>◆ Cision</span><span>◆ HARO</span><span>◆ Brand24</span><span>◆ ReviewTrackers</span></div>
+      </div>
+
+      <div>
+        <div class="subh"><span class="tag">17</span> Video &amp; Visual Marketing</div>
+        <p class="body">Video accounts for 82% of all internet traffic. YouTube is the world's second-largest search engine. We help you win that battlefield.</p>
+        <ul class="blist" style="margin-top:4mm; columns:2; column-gap:10mm;">
+          <li>Short-Form Performance Video: 15–60s platform-native for TikTok, Reels, Shorts</li>
+          <li>Explainer &amp; Product Demo: animated or live-action, 90 seconds or less</li>
+          <li>Testimonial &amp; Case Study Videos: highest-converting content at decision stage</li>
+          <li>YouTube Channel Management: SEO, channel architecture, Analytics optimization</li>
+          <li>YouTube Ads: TrueView, non-skippable, bumper, and masthead formats</li>
+        </ul>
+        <div class="toolbar"><span>◆ Descript</span><span>◆ Riverside.fm</span><span>◆ Adobe Premiere</span><span>◆ TubeBuddy</span><span>◆ VidIQ</span></div>
+      </div>
+    </div>
+
+    <div class="folio">
+      <span class="mark"><span class="dot"></span> DIANAPPS · 2026</span>
+      <span>PR · Video · International SEO</span>
+      <span class="num">19</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+          PAGE 18 — Omni-Channel Orchestration
+============================================================ -->
+<section class="page" data-screen-label="20 Omni-Channel">
+  <div class="sheet">
+    <div class="svc-head">
+      <span class="n">Service 18</span>
+      <h2>Omni-Channel Orchestration</h2>
+      <div class="sub">
+        Every Channel. One Conversation. Zero Gaps. Customers don't live in channels — they move
+        fluidly across them.
+      </div>
+    </div>
+
+    <p class="body" style="max-width:170mm;">
+      DianApps orchestrates every touchpoint — from TikTok discovery to Google research to Reddit
+      comparison to Instagram retargeting to email conversion to push notification LTV — as a
+      single coherent narrative. Not six disconnected campaigns.
+    </p>
+
+    <div class="stages" style="margin-top:8mm;">
+      <div class="hh">Stage</div>
+      <div class="hh">Channels Activated</div>
+      <div class="hh">Message Objective</div>
+      <div class="hh">Key KPI</div>
+
+      <div class="cell stg">Awareness</div>
+      <div class="cell">Paid Social, YouTube, TikTok, Display</div>
+      <div class="cell">Introduce the problem &amp; brand positioning</div>
+      <div class="cell">Reach, view-through rate, brand lift</div>
+
+      <div class="cell stg">Consideration</div>
+      <div class="cell">SEO, Content, Reddit, LinkedIn, Email</div>
+      <div class="cell">Educate on solution, differentiate</div>
+      <div class="cell">Organic sessions, email sign-ups, lead score</div>
+
+      <div class="cell stg">Intent</div>
+      <div class="cell">Paid Search, Retargeting, Comparison Content</div>
+      <div class="cell">Convert research intent to trial/purchase</div>
+      <div class="cell">CPC, ROAS, cost per lead, demos</div>
+
+      <div class="cell stg">Conversion</div>
+      <div class="cell">Email Automation, SMS, Push, CRO</div>
+      <div class="cell">Remove friction, deliver the offer</div>
+      <div class="cell">Conversion rate, CPA, cart recovery</div>
+
+      <div class="cell stg">Onboarding</div>
+      <div class="cell">In-App, Email Drip, Push Notifications</div>
+      <div class="cell">Achieve first value moment in 72 hours</div>
+      <div class="cell">D1/D7 activation rate, feature adoption</div>
+
+      <div class="cell stg">Retention</div>
+      <div class="cell">Lifecycle Email, Loyalty SMS, Re-engagement</div>
+      <div class="cell">Increase purchase frequency and depth</div>
+      <div class="cell">LTV, repeat purchase rate, churn</div>
+
+      <div class="cell stg">Advocacy</div>
+      <div class="cell">Referral Programs, UGC, Review Outreach</div>
+      <div class="cell">Convert loyal customers to brand ambassadors</div>
+      <div class="cell">NPS, referral rate, UGC volume</div>
+    </div>
+
+    <div class="toolbar">
+      <span>◆ Braze</span><span>◆ Klaviyo</span><span>◆ Segment</span><span>◆ mParticle</span>
+      <span>◆ Salesforce Marketing Cloud</span><span>◆ HubSpot</span><span>◆ Marketo</span><span>◆ Intercom</span>
+    </div>
+
+    <div class="folio">
+      <span class="mark"><span class="dot"></span> DIANAPPS · 2026</span>
+      <span>Omni-Channel Orchestration</span>
+      <span class="num">20</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+                  PAGE 19 — Why DianApps
+============================================================ -->
+<section class="page" data-screen-label="21 Why DianApps">
+  <div class="sheet">
+    <h2 class="h1" style="font-size:30pt;">We Stand Above<br><em>the Competition.</em></h2>
+    <p class="lede" style="margin-top:5mm; max-width:160mm;">
+      Four principles that govern every engagement — and separate DianApps from every agency,
+      freelancer, and in-house team you've worked with before.
+    </p>
+
+    <div class="two" style="margin-top:10mm; gap:6mm;">
+      <div class="p-card">
+        <span class="num">PRINCIPLE 01</span>
+        <h4>Zero Conflict of Interest</h4>
+        <p class="body">
+          We own no media. We take no affiliate commissions. We have no revenue-sharing arrangements
+          with platforms. Every recommendation is driven exclusively by one thing: your ROAS, LTV,
+          and business outcomes. We have never and will never recommend a channel because it's
+          profitable for us to do so.
+        </p>
+      </div>
+
+      <div class="p-card">
+        <span class="num">PRINCIPLE 02</span>
+        <h4>Outcomes, Not Activity</h4>
+        <p class="body">
+          We commit to contractual KPI targets — ROAS thresholds, CAC maximums, retention benchmarks —
+          with monthly accountability reviews. Our engagement model is built around results, not
+          retainer hours. If we miss agreed targets, we extend our work until we deliver them.
+        </p>
+      </div>
+
+      <div class="p-card">
+        <span class="num">PRINCIPLE 03</span>
+        <h4>Full-Stack Data Integration</h4>
+        <p class="body">
+          Our development and marketing teams share the same data layer. Attribution is built into
+          the product at the SDK and tagging level — not patched in after launch. This means zero
+          blind spots between campaign exposure and in-product revenue events.
+        </p>
+      </div>
+
+      <div class="p-card">
+        <span class="num">PRINCIPLE 04</span>
+        <h4>AI-Native at Every Layer</h4>
+        <p class="body">
+          AI doesn't augment our work — it accelerates the quality of every decision we make. From
+          GEO strategy to predictive LTV modeling, creative performance forecasting, and bidding
+          intelligence, we apply machine learning where it creates compounding advantage.
+        </p>
+      </div>
+    </div>
+
+    <div class="folio">
+      <span class="mark"><span class="dot"></span> DIANAPPS · 2026</span>
+      <span>Why DianApps · Principles</span>
+      <span class="num">21</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+          PAGE 20 — Capability Matrix Comparison
+============================================================ -->
+<section class="page" data-screen-label="22 Capability Matrix">
+  <div class="sheet">
+
+
+    <h2 class="h1" style="font-size:28pt;">
+      DianApps <em>vs the Market.</em><br>Capability, side-by-side.
+    </h2>
+
+    <p class="lede" style="margin-top:5mm; max-width:170mm;">
+      Most agencies specialize in 2–3 channels. Specialist agencies master one. Freelancers have
+      capacity limits. DianApps is purpose-built to operate all 18 disciplines simultaneously —
+      with shared data and a unified attribution layer that makes the sum greater than its parts.
+    </p>
+
+    <table class="matrix" style="margin-top:8mm;">
+      <thead>
+        <tr>
+          <th style="width:62mm;">Capability</th>
+          <th class="c" style="width:32mm;">DianApps</th>
+          <th class="c">Full-Service Agency</th>
+          <th class="c">Specialist Agency</th>
+          <th class="c">Freelancer</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td class="cap">End-to-End 18-Service Marketing</td><td class="c dianapps"><span class="chk">✔</span></td><td class="c">Partial</td><td class="c"><span class="xno">✗</span></td><td class="c"><span class="xno">✗</span></td></tr>
+        <tr><td class="cap">SEO + AEO + GEO (All Three)</td><td class="c dianapps"><span class="chk">✔</span></td><td class="c">SEO Only</td><td class="c">SEO Only</td><td class="c"><span class="xno">✗</span></td></tr>
+        <tr><td class="cap">Reddit Ads Management</td><td class="c dianapps"><span class="chk">✔</span></td><td class="c">Rare</td><td class="c"><span class="xno">✗</span></td><td class="c"><span class="xno">✗</span></td></tr>
+        <tr><td class="cap">AI-Powered Ad Creative at Scale</td><td class="c dianapps"><span class="chk">✔</span></td><td class="c">Limited</td><td class="c"><span class="xno">✗</span></td><td class="c"><span class="xno">✗</span></td></tr>
+        <tr><td class="cap">GEO / LLM Citation Optimization</td><td class="c dianapps"><span class="chk">✔</span></td><td class="c"><span class="xno">✗</span></td><td class="c"><span class="xno">✗</span></td><td class="c"><span class="xno">✗</span></td></tr>
+        <tr><td class="cap">Mobile Attribution (SKAN/iOS)</td><td class="c dianapps"><span class="chk">✔</span></td><td class="c">Outsourced</td><td class="c"><span class="xno">✗</span></td><td class="c"><span class="xno">✗</span></td></tr>
+        <tr><td class="cap">Multi-Language SEO (47+ langs)</td><td class="c dianapps"><span class="chk">✔</span></td><td class="c">Partial</td><td class="c">Partial</td><td class="c"><span class="xno">✗</span></td></tr>
+        <tr><td class="cap">Incrementality Testing</td><td class="c dianapps"><span class="chk">✔</span></td><td class="c">Rarely</td><td class="c"><span class="xno">✗</span></td><td class="c"><span class="xno">✗</span></td></tr>
+        <tr><td class="cap">Dev + Marketing Shared Data Layer</td><td class="c dianapps"><span class="chk">✔</span></td><td class="c"><span class="xno">✗</span></td><td class="c"><span class="xno">✗</span></td><td class="c"><span class="xno">✗</span></td></tr>
+        <tr><td class="cap">Outcome SLAs (Contractual KPIs)</td><td class="c dianapps"><span class="chk">✔</span></td><td class="c"><span class="xno">✗</span></td><td class="c"><span class="xno">✗</span></td><td class="c"><span class="xno">✗</span></td></tr>
+        <tr><td class="cap">Zero Conflict of Interest</td><td class="c dianapps"><span class="chk">✔</span></td><td class="c">Often Compromised</td><td class="c">Often Compromised</td><td class="c"><span class="chk">✔</span></td></tr>
+      </tbody>
+    </table>
+
+    <p class="small" style="margin-top:6mm;">
+      Key — <span class="chk">✔</span> full capability &nbsp; <span class="xno">✗</span> not offered &nbsp;
+      <span style="color:var(--muted);">grey = partial or outsourced</span>
+    </p>
+
+    <div class="folio">
+      <span class="mark"><span class="dot"></span> DIANAPPS · 2026</span>
+      <span>Capability Matrix</span>
+      <span class="num">22</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+          PAGE 21 — Marketing Technology Stack
+============================================================ -->
+<section class="page" data-screen-label="23 Tech Stack">
+  <div class="sheet">
+    <header>
+      <span class="eyebrow">Marketing Technology Stack</span>
+      <span class="mono">23 / 60+ Platforms</span>
+    </header>
+
+    <h2 class="h1" style="font-size:32pt;">
+      60<small style="font-size:0.55em; color:var(--orange);">+</small> Platforms.<br>
+      <em>One Unified Growth Stack.</em>
+    </h2>
+    <p class="lede" style="margin-top:5mm; max-width:170mm;">
+      DianApps operates fluently across 60+ marketing technology platforms — and connects them
+      into a unified growth stack where data flows freely from campaign to revenue. No silos.
+      No integration gaps. No lost attribution.
+    </p>
+
+    <div class="stack-grid" style="margin-top:10mm;">
+      <div class="stack-card">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 16V11"/><path d="M12 16V7"/><path d="M17 16v-3"/></svg></span>
+        <h4><span class="mono" style="color:var(--orange); font-size:9pt;">01</span> Analytics &amp; Attribution</h4>
+        <div class="tools">GA4 · AppsFlyer · Adjust · Amplitude · Mixpanel · Segment · Heap · Triple Whale · Northbeam</div>
+      </div>
+      <div class="stack-card">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3a14 14 0 0 1 0 18"/><path d="M12 3a14 14 0 0 0 0 18"/><path d="M3 12h18"/></svg></span>
+        <h4><span class="mono" style="color:var(--orange); font-size:9pt;">02</span> Paid Media Platforms</h4>
+        <div class="tools">Google Ads · Meta Ads · LinkedIn · TikTok Ads · Reddit Ads · Microsoft Ads · Apple Search Ads · DV360 · The Trade Desk · Amazon DSP</div>
+      </div>
+      <div class="stack-card">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
+        <h4><span class="mono" style="color:var(--orange); font-size:9pt;">03</span> SEO &amp; Content Intelligence</h4>
+        <div class="tools">Ahrefs · Semrush · Screaming Frog · Surfer SEO · Clearscope · BrightEdge · Botify · Moz Pro · Search Console</div>
+      </div>
+      <div class="stack-card">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9l-5-5H6a2 2 0 0 0-2 2z"/><path d="M8 13h8"/><path d="M8 17h5"/><circle cx="16" cy="9" r="1.5" fill="currentColor" stroke="none"/></svg></span>
+        <h4><span class="mono" style="color:var(--orange); font-size:9pt;">04</span> Marketing Automation &amp; CRM</h4>
+        <div class="tools">HubSpot · Salesforce Marketing Cloud · Klaviyo · Braze · Iterable · Customer.io · ActiveCampaign · Marketo · Pardot</div>
+      </div>
+      <div class="stack-card">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4h6v5l4 5v5a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-5l4-5z"/><path d="M9 14h6"/></svg></span>
+        <h4><span class="mono" style="color:var(--orange); font-size:9pt;">05</span> CRO &amp; Experimentation</h4>
+        <div class="tools">VWO · Optimizely · Convert · Hotjar · FullStory · Crazy Egg · Unbounce · AB Tasty</div>
+      </div>
+      <div class="stack-card">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6"/><path d="M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg></span>
+        <h4><span class="mono" style="color:var(--orange); font-size:9pt;">06</span> Data Infrastructure &amp; BI</h4>
+        <div class="tools">BigQuery · Snowflake · Looker · Tableau · Power BI · dbt · Fivetran · mParticle · Supermetrics</div>
+      </div>
+    </div>
+
+    <div class="folio">
+      <span class="mark"><span class="dot"></span> DIANAPPS · 2026</span>
+      <span>Marketing Technology Stack</span>
+      <span class="num">23</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+                PAGE 22 — Closing CTA
+============================================================ -->
+<section class="page cta-page" data-screen-label="24 Closing CTA">
+  <span class="crop tl" style="border-color:#fff;"></span>
+  <span class="crop tr" style="border-color:#fff;"></span>
+  <span class="crop bl" style="border-color:#fff;"></span>
+  <span class="crop br" style="border-color:#fff;"></span>
+
+  <header style="display:flex; justify-content:space-between; align-items:center;">
+    <span class="eyebrow">Next Step</span>
+    <span class="mono mark-logo" style="color:#fff;"><span class="dian">Dian</span><span class="apps" style="color:#fff;">Apps</span></span>
+  </header>
+
+  <h2 class="cta-title">
+    Stop Running Channels.<br>
+    <em>Start Running a System.</em>
+  </h2>
+
+  <p class="cta-body">
+    Book a 60-minute Marketing Audit with a DianApps senior strategist. We'll map your current stack,
+    identify your largest attribution gaps, and deliver a prioritized 90-day growth roadmap — at
+    zero cost and zero obligation.
+  </p>
+
+  <ul class="cta-list">
+    <li><span class="arrow">►</span> Book Your Free 60-Min Marketing Audit</li>
+    <li><span class="arrow">►</span> Request a Custom 90-Day Growth Roadmap</li>
+    <li><span class="arrow">►</span> Get Your Attribution Gap Analysis</li>
+  </ul>
+
+  <div class="cta-contact">
+    <div>
+      <div class="line"><b>Direct</b> dianapps.com/marketing-audit</div>
+      <div class="url" style="margin-top:4mm;">dianapps.com/marketing-audit</div>
+      <div class="line" style="margin-top:4mm;">hello@dianapps.com</div>
+    </div>
+    <div>
+      <div class="line"><b>Reach Us Globally</b>
+        +1 443 348 9051 · USA<br>
+        +91 88754 52055 · WhatsApp<br>
+        +61 483 931 705 · AUS
+      </div>
+    </div>
+  </div>
+
+  <div style="margin-top:8mm; padding-top:6mm; border-top:1px solid rgba(255,255,255,0.14); display:flex; justify-content:space-between; align-items:center; font-family:var(--mono); font-size:7.5pt; color:#8B96B8; letter-spacing:0.12em; text-transform:uppercase;">
+    <span>18 Services · 72hr Audit Delivery · 3.8× Avg. ROAS · 98% Client Retention · $2B+ Revenue Influenced</span>
+    <span>© 2026 DianApps · 360° Marketing Intelligence</span>
+  </div>
+</section>
+
+<script>
+  // Build rail nav — cheap TOC
+  const pages = document.querySelectorAll('.page[data-screen-label]');
+  const rail = document.getElementById('rail');
+  pages.forEach((p, i) => {
+    const btn = document.createElement('button');
+    const label = p.dataset.screenLabel.split(' ').slice(0,1)[0];
+    btn.textContent = label;
+    btn.title = p.dataset.screenLabel;
+    btn.addEventListener('click', () => {
+      p.scrollIntoView({behavior:'smooth', block:'start'});
+      // intentionally avoid highlighting navigation-wise
+    });
+    rail.appendChild(btn);
+  });
+
+  // mark current page as user scrolls
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting){
+        const idx = [...pages].indexOf(e.target);
+        rail.querySelectorAll('button').forEach((b,i)=>b.classList.toggle('on', i===idx));
+        localStorage.setItem('dianapps_brochure_page', idx);
+      }
+    });
+  }, {threshold: 0.5});
+  pages.forEach(p => io.observe(p));
+
+  // restore last page
+  const last = parseInt(localStorage.getItem('dianapps_brochure_page') || '0', 10);
+  if (last && pages[last]) {
+    // Delay slightly so layout settles
+    requestAnimationFrame(() => pages[last].scrollIntoView({block:'start'}));
+  }
+</script>
+
+<script>
+  // ---------- TWEAKABLE DEFAULTS ----------
+  const TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{
+    "orange": "#FF6B1A",
+    "navy": "#0A1F5C",
+    "paperTone": "#FAFAF7",
+    "showCropMarks": true,
+    "showGuides": false,
+    "coverEdition": "2026 Edition",
+    "coverTagline": "360° Full-Spectrum Marketing Intelligence",
+    "density": "comfortable"
+  }/*EDITMODE-END*/;
+
+  const TW = { ...TWEAK_DEFAULTS };
+
+  function applyTweaks(t){
+    const r = document.documentElement;
+    r.style.setProperty('--orange', t.orange);
+    r.style.setProperty('--navy', t.navy);
+    r.style.setProperty('--bg', t.paperTone);
+    document.body.classList.toggle('guides', !!t.showGuides);
+    document.body.classList.toggle('no-crops', !t.showCropMarks);
+    document.body.classList.toggle('dense', t.density === 'dense');
+    document.body.classList.toggle('airy', t.density === 'airy');
+    // derive orange-deep / orange-soft from orange
+    const hex = t.orange.replace('#','');
+    const R = parseInt(hex.slice(0,2),16), G = parseInt(hex.slice(2,4),16), B = parseInt(hex.slice(4,6),16);
+    r.style.setProperty('--orange-soft', `rgba(${R},${G},${B},0.11)`);
+    const dR = Math.max(0, R-60), dG = Math.max(0, G-50), dB = Math.max(0, B-20);
+    r.style.setProperty('--orange-deep', `rgb(${dR},${dG},${dB})`);
+    // cover edition + tagline
+    const ed = document.querySelector('[data-tw="cover-edition"]');
+    if (ed) ed.textContent = t.coverEdition;
+    const tg = document.querySelector('[data-tw="cover-tagline"]');
+    if (tg) tg.textContent = t.coverTagline;
+  }
+  applyTweaks(TW);
+
+  // ---------- TWEAKS PANEL ----------
+  let panel = null;
+  function buildPanel(){
+    if (panel) return panel;
+    panel = document.createElement('div');
+    panel.id = 'tweaks-panel';
+    panel.innerHTML = `
+      <div class="tp-head">
+        <span class="tp-dot"></span>
+        <b>Tweaks</b>
+        <span class="tp-sub">Live controls · DianApps Brochure</span>
+      </div>
+      <div class="tp-section">
+        <label>Accent (orange)</label>
+        <div class="tp-row">
+          <input type="color" data-k="orange" value="${TW.orange}">
+          <input type="text"  data-k="orange" value="${TW.orange}" class="tp-hex">
+        </div>
+      </div>
+      <div class="tp-section">
+        <label>Navy</label>
+        <div class="tp-row">
+          <input type="color" data-k="navy" value="${TW.navy}">
+          <input type="text"  data-k="navy" value="${TW.navy}" class="tp-hex">
+        </div>
+      </div>
+      <div class="tp-section">
+        <label>Paper tone</label>
+        <div class="tp-swatches" data-k="paperTone">
+          <button data-v="#FFFFFF" style="background:#FFFFFF"></button>
+          <button data-v="#FAFAF7" style="background:#FAFAF7"></button>
+          <button data-v="#F5F0E6" style="background:#F5F0E6"></button>
+          <button data-v="#EEF1FA" style="background:#EEF1FA"></button>
+          <button data-v="#0A1F5C" style="background:#0A1F5C"></button>
+        </div>
+      </div>
+      <div class="tp-section">
+        <label>Density</label>
+        <div class="tp-seg" data-k="density">
+          <button data-v="dense">Dense</button>
+          <button data-v="comfortable">Normal</button>
+          <button data-v="airy">Airy</button>
+        </div>
+      </div>
+      <div class="tp-section">
+        <label>Cover edition</label>
+        <input type="text" data-k="coverEdition" value="${TW.coverEdition}">
+      </div>
+      <div class="tp-section">
+        <label>Cover tagline</label>
+        <input type="text" data-k="coverTagline" value="${TW.coverTagline}">
+      </div>
+      <div class="tp-section">
+        <label>Print marks &amp; guides</label>
+        <div class="tp-toggles">
+          <label class="tp-check"><input type="checkbox" data-k="showCropMarks" ${TW.showCropMarks?'checked':''}> Crop marks</label>
+          <label class="tp-check"><input type="checkbox" data-k="showGuides" ${TW.showGuides?'checked':''}> Bleed + safe zone</label>
+        </div>
+      </div>
+      <div class="tp-foot">
+        <button class="tp-reset">Reset</button>
+      </div>
+    `;
+    document.body.appendChild(panel);
+
+    panel.querySelectorAll('input[type="color"], input[type="text"]').forEach(el => {
+      el.addEventListener('input', e => {
+        const k = el.dataset.k; let v = el.value;
+        set(k, v);
+        // sync paired color/hex
+        panel.querySelectorAll(`[data-k="${k}"]`).forEach(x => { if (x !== el && (x.type==='color' || x.type==='text')) x.value = v; });
+      });
+    });
+    panel.querySelectorAll('input[type="checkbox"]').forEach(el => {
+      el.addEventListener('change', () => set(el.dataset.k, el.checked));
+    });
+    panel.querySelectorAll('.tp-swatches button, .tp-seg button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const k = btn.parentElement.dataset.k;
+        set(k, btn.dataset.v);
+        syncSegs();
+      });
+    });
+    panel.querySelector('.tp-reset').addEventListener('click', () => {
+      Object.assign(TW, TWEAK_DEFAULTS);
+      applyTweaks(TW);
+      persist(TW);
+      // rebuild inputs to defaults
+      panel.remove(); panel = null; buildPanel();
+    });
+    syncSegs();
+    return panel;
+  }
+  function syncSegs(){
+    if (!panel) return;
+    panel.querySelectorAll('.tp-swatches').forEach(sw => {
+      const k = sw.dataset.k;
+      sw.querySelectorAll('button').forEach(b => b.classList.toggle('on', b.dataset.v === TW[k]));
+    });
+    panel.querySelectorAll('.tp-seg').forEach(sg => {
+      const k = sg.dataset.k;
+      sg.querySelectorAll('button').forEach(b => b.classList.toggle('on', b.dataset.v === TW[k]));
+    });
+  }
+  function set(k, v){
+    TW[k] = v;
+    applyTweaks(TW);
+    persist({ [k]: v });
+  }
+  function persist(edits){
+    try{ window.parent.postMessage({type:'__edit_mode_set_keys', edits}, '*'); }catch(e){}
+  }
+
+  // ---------- PROTOCOL ----------
+  window.addEventListener('message', (ev) => {
+    const d = ev.data || {};
+    if (d.type === '__activate_edit_mode'){
+      buildPanel();
+      panel.classList.add('on');
+      document.body.classList.add('tw-active');
+    } else if (d.type === '__deactivate_edit_mode'){
+      if (panel) panel.classList.remove('on');
+      document.body.classList.remove('tw-active');
+    }
+  });
+  try { window.parent.postMessage({type:'__edit_mode_available'}, '*'); } catch(e){}
+</script>
+
+<style>
+  /* density modifiers */
+  body.dense .sheet{ padding: 12mm 11mm 18mm; }
+  body.airy  .sheet{ padding: 20mm 18mm 26mm; }
+  body.no-crops .crop{ display:none !important; }
+  /* tweaks panel */
+  #tweaks-panel{
+    position:fixed; right:-360px; bottom:24px; width:320px;
+    background:#0A1F5C; color:#fff; border-radius:14px;
+    box-shadow:0 30px 60px -20px rgba(10,31,92,0.5), 0 0 0 1px rgba(255,255,255,0.06);
+    font-family:'Inter',sans-serif; font-size:12px;
+    padding:18px; z-index:250;
+    transition: right .35s cubic-bezier(.4,0,.2,1);
+    max-height: calc(100vh - 48px); overflow-y:auto;
+  }
+  #tweaks-panel.on{ right:24px;}
+  #tweaks-panel .tp-head{ display:flex; align-items:center; gap:8px; padding-bottom:12px; border-bottom:1px solid rgba(255,255,255,0.1); margin-bottom:14px;}
+  #tweaks-panel .tp-dot{ width:8px; height:8px; border-radius:50%; background:var(--orange); box-shadow:0 0 10px var(--orange);}
+  #tweaks-panel .tp-head b{ font-size:13px; letter-spacing:-0.01em;}
+  #tweaks-panel .tp-head .tp-sub{ margin-left:auto; font-family:'JetBrains Mono',monospace; font-size:8px; letter-spacing:0.15em; text-transform:uppercase; color:rgba(255,255,255,0.4);}
+  #tweaks-panel .tp-section{ margin-bottom:14px;}
+  #tweaks-panel label{ display:block; font-family:'JetBrains Mono',monospace; font-size:8.5px; letter-spacing:0.15em; text-transform:uppercase; color:rgba(255,255,255,0.55); margin-bottom:6px; font-weight:600;}
+  #tweaks-panel .tp-row{ display:flex; gap:6px; align-items:center;}
+  #tweaks-panel input[type="color"]{ width:36px; height:32px; border:none; border-radius:6px; background:transparent; cursor:pointer; padding:0;}
+  #tweaks-panel input[type="color"]::-webkit-color-swatch-wrapper{ padding:0;}
+  #tweaks-panel input[type="color"]::-webkit-color-swatch{ border:1px solid rgba(255,255,255,0.2); border-radius:6px;}
+  #tweaks-panel input[type="text"]{ flex:1; background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.1); color:#fff; padding:7px 10px; border-radius:6px; font-family:'JetBrains Mono',monospace; font-size:11px; outline:none;}
+  #tweaks-panel input[type="text"]:focus{ border-color:var(--orange);}
+  #tweaks-panel .tp-swatches{ display:flex; gap:6px;}
+  #tweaks-panel .tp-swatches button{ width:34px; height:28px; border:2px solid rgba(255,255,255,0.15); border-radius:6px; cursor:pointer; padding:0;}
+  #tweaks-panel .tp-swatches button.on{ border-color:var(--orange); box-shadow:0 0 0 2px rgba(255,107,26,0.25);}
+  #tweaks-panel .tp-seg{ display:flex; background:rgba(255,255,255,0.06); border-radius:8px; padding:3px;}
+  #tweaks-panel .tp-seg button{ flex:1; background:transparent; border:none; color:rgba(255,255,255,0.6); padding:7px 0; font-size:11px; font-weight:600; cursor:pointer; border-radius:5px; font-family:inherit;}
+  #tweaks-panel .tp-seg button.on{ background:var(--orange); color:#fff;}
+  #tweaks-panel .tp-toggles{ display:flex; flex-direction:column; gap:6px;}
+  #tweaks-panel .tp-check{ display:flex; align-items:center; gap:8px; color:#fff; font-family:'Inter',sans-serif; font-size:11.5px; letter-spacing:0; text-transform:none; cursor:pointer; margin-bottom:0;}
+  #tweaks-panel .tp-check input{ accent-color:var(--orange);}
+  #tweaks-panel .tp-foot{ padding-top:12px; border-top:1px solid rgba(255,255,255,0.1); display:flex; justify-content:flex-end;}
+  #tweaks-panel .tp-reset{ background:transparent; border:1px solid rgba(255,255,255,0.2); color:#fff; padding:7px 14px; border-radius:6px; font-family:'JetBrains Mono',monospace; font-size:10px; letter-spacing:0.1em; text-transform:uppercase; cursor:pointer; font-weight:600;}
+  #tweaks-panel .tp-reset:hover{ background:var(--orange); border-color:var(--orange);}
+</style>
+
+</body>
+</html>
